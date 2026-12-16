@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn workshop plan</title>
+<meta name="claude:search" content="A review plan for a 50-slide university workshop called LinkedIn: From Campus to Career. It lays out the chapter-by-chapter slide outline, a cited evidence bank of LinkedIn statistics and 2025–2026 platform trends, the presenter's fact-checked career stories, three student exercises, and four visual template options shown as rendered sample slides with their font pairings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Plus+Jakarta+Sans:wght@500;800&family=Inter:wght@400;600&family=Archivo+Black&family=DM+Sans:wght@400;700&family=Space+Grotesk:wght@500;700&family=Work+Sans:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9ecf2);--mute:light-dark(#4a5160,#a4acba);--line:light-dark(#dde1e8,#2a303b);--red:light-dark(#c1121f,#ff6b74);--blue:light-dark(#0b4f8a,#7fb6ea);--soft:light-dark(#f3f5f8,#171b22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Literata,Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:700;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.2vw,36px)}
+h3{font-size:19px;line-height:1.3}
+p{margin:0 0 1em;max-width:70ch}
+a{color:var(--blue)}
+small,.note{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);border-block:1px solid var(--line);background:var(--bg);font-size:14.5px}
+nav.scroll a{flex:none;padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--ink);background:var(--soft)}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--blue);color:#fff;outline:none}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+/* hero */
+.hero{background:var(--blue);color:#fff}
+:root .hero{--blue:#0b4f8a}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero p{color:#dce9f6}
+.status{display:inline-block;background:#fff;color:#0b4f8a;font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.asks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.asks li{background:rgba(255,255,255,.1);padding:10px 14px;border-radius:10px;font-size:15.5px}
+.asks b{color:#fff}
+.journey{width:100%;height:auto;display:block}
+/* facts row */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.kpis div{background:var(--bg);padding:16px}
+.kpis b{display:block;font-size:30px;line-height:1.1}
+.kpis span{font-size:14px;color:var(--mute)}
+/* trends */
+.trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.trend{border-top:3px solid var(--ink);padding-top:12px}
+.trend p{font-size:15.5px;margin-bottom:.6em}
+.trend .use{font-size:14.5px;color:var(--mute)}
+.src{font-size:13.5px;color:var(--mute)}
+.src a{color:inherit}
+/* evidence table */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mute);font-weight:600}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.t-ok{background:light-dark(#e4f0fb,#0f2a44);color:var(--blue)}
+.t-sec{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.t-old{background:light-dark(#fff2d6,#3a2c0c);color:light-dark(#7a5200,#f1c66b)}
+.t-no{background:light-dark(#fde5e7,#45141a);color:var(--red)}
+/* outline */
+.chapters{display:grid;gap:26px}
+.ch{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:760px){.ch{grid-template-columns:minmax(0,1fr)}}
+.ch .meta p{font-size:15px;color:var(--mute);margin:0 0 .5em}
+.ch .time{font-size:14px;font-weight:600;color:var(--red)}
+.slides{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.slides li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.slides li i{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums}
+.slides li em{font-style:normal;font-size:13.5px;color:var(--mute);display:block}
+.pill{font-size:12.5px;font-weight:600;padding:1px 7px;border-radius:999px;margin-left:6px;white-space:nowrap}
+.p-new{background:var(--red);color:#fff}
+.p-story{background:var(--ink);color:var(--bg)}
+.p-ex{background:var(--blue);color:#fff}
+.timebar{display:flex;height:34px;border-radius:8px;overflow:hidden;font-size:13px;color:#fff;margin:6px 0 4px}
+.timebar div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+/* stories */
+.storygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.story{background:var(--soft);padding:18px;border-radius:12px}
+.story h3{margin-bottom:6px}
+.story .via{font-size:14px;font-weight:600}
+.via.li{color:var(--blue)}.via.other{color:var(--mute)}.via.check{color:var(--red)}
+blockquote{margin:10px 0;padding:10px 14px;border-left:3px solid var(--blue);background:var(--bg);font-size:15px}
+/* exercises */
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.ex div{border:1px solid var(--line);border-radius:12px;padding:18px}
+.ex b.n{font-size:14px;color:var(--red)}
+.ex .ba{font-size:15px}
+.ex .ba s{color:var(--mute)}
+/* templates */
+.tpl{border-top:1px solid var(--line);padding-top:22px;margin-top:22px}
+.tpl-head{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;justify-content:space-between}
+.tpl-head h3{font-size:24px;margin:0}
+.rec{background:var(--red);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px;font-family:Inter,sans-serif;vertical-align:middle;margin-left:8px}
+.fonts{font-size:15px;color:var(--mute)}
+.deck{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 0 8px}
+.deck > *{flex:0 0 min(78%,400px);scroll-snap-align:start}
+.sl{aspect-ratio:16/9;container-type:inline-size;position:relative;overflow:hidden;border-radius:6px;box-shadow:0 1px 0 var(--line),0 6px 18px rgba(0,0,0,.12)}
+.cap{font-size:13.5px;color:var(--mute);margin-top:6px}
+.tpl-notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;font-size:15px}
+.tpl-notes b{display:block;font-size:14px;color:var(--mute);font-weight:600}
+.sw{display:flex;gap:6px;margin-top:4px}
+.sw span{width:26px;height:26px;border-radius:6px;border:1px solid var(--line)}
+.dots{display:flex;gap:8px;justify-content:flex-end}
+.dots button{font:inherit;font-size:14px;min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.dots button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* ===== template 1: Clean Professional ===== */
+.t1{background:#fff;color:#0b1b2b;font-family:Inter,sans-serif}
+.t1 h4{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;margin:0;line-height:1.05;letter-spacing:-.01em}
+.t1 .panel{position:absolute;inset:0 62% 0 0;background:#0a66c2}
+.t1.cover h4{position:absolute;left:43%;right:6%;top:24%;font-size:7.4cqw}
+.t1.cover p{position:absolute;left:43%;right:6%;top:62%;font-size:2.8cqw;color:#3d4b5c;margin:0}
+.t1.cover .k{position:absolute;left:6%;bottom:9%;color:#fff;font-size:2.4cqw;font-weight:600}
+.t1.cover .mark{position:absolute;left:6%;top:12%;width:16cqw;height:16cqw;border-radius:3cqw;background:#fff;opacity:.16}
+.t1.stat{background:#eef3f8}
+.t1.stat .big{position:absolute;left:7%;top:16%;font-family:'Plus Jakarta Sans';font-weight:800;font-size:15cqw;color:#0a66c2;line-height:1}
+.t1.stat h4{position:absolute;left:7%;right:8%;top:56%;font-size:4.2cqw}
+.t1.stat .s{position:absolute;left:7%;bottom:7%;font-size:1.9cqw;color:#5b6b7d}
+.t1.story h4{position:absolute;left:6%;right:6%;top:9%;font-size:4.6cqw}
+.t1.story .cols{position:absolute;left:6%;right:6%;top:36%;bottom:10%;display:grid;grid-template-columns:1fr 1fr 1fr;gap:3cqw}
+.t1.story .cols div{border-top:.6cqw solid #0a66c2;padding-top:1.6cqw;font-size:2.3cqw;color:#3d4b5c}
+.t1.story .cols b{display:block;font-family:'Plus Jakarta Sans';font-size:5.4cqw;color:#0b1b2b;line-height:1.1}
+
+/* ===== template 2: Bold Story ===== */
+.t2{background:#fff;color:#0d0d0d;font-family:'DM Sans',sans-serif}
+.t2 h4{font-family:'Archivo Black',sans-serif;font-weight:400;margin:0;line-height:1;letter-spacing:-.02em}
+.t2.cover h4{position:absolute;left:6%;right:6%;top:14%;font-size:10.5cqw}
+.t2.cover h4 mark{background:#ffe14d;color:inherit;padding:0 .08em}
+.t2.cover p{position:absolute;left:6%;right:40%;bottom:9%;font-size:2.6cqw;margin:0}
+.t2.cover .who{position:absolute;right:6%;bottom:9%;font-size:2.2cqw;text-align:right;font-weight:700}
+.t2.stat{background:#ffe14d}
+.t2.stat .big{position:absolute;left:6%;top:6%;font-family:'Archivo Black';font-size:22cqw;line-height:1}
+.t2.stat h4{position:absolute;left:6%;right:8%;top:56%;font-size:4.6cqw}
+.t2.stat .s{position:absolute;left:6%;bottom:7%;font-size:1.9cqw}
+.t2.story{background:#0d0d0d;color:#fff}
+.t2.story .q{position:absolute;left:6%;right:6%;top:10%;font-size:3cqw;line-height:1.35;border-left:.8cqw solid #ffe14d;padding-left:3cqw;color:#e8e8e8}
+.t2.story h4{position:absolute;left:6%;right:6%;bottom:10%;font-size:6.2cqw}
+.t2.story h4 span{color:#ffe14d}
+
+/* ===== template 3: Campus Energy ===== */
+.t3{background:#2541e8;color:#fff;font-family:'Work Sans',sans-serif}
+.t3 h4{font-family:'Space Grotesk',sans-serif;font-weight:700;margin:0;line-height:1.02}
+.t3 .blob{position:absolute;border-radius:50%}
+.t3.cover .b1{width:44cqw;height:44cqw;right:-10cqw;top:-12cqw;background:#ff7ac6}
+.t3.cover .b2{width:26cqw;height:26cqw;right:16cqw;bottom:-10cqw;background:#ffd23f}
+.t3.cover h4{position:absolute;left:6%;right:38%;top:20%;font-size:8cqw}
+.t3.cover p{position:absolute;left:6%;right:40%;bottom:10%;font-size:2.5cqw;margin:0;color:#dfe4ff}
+.t3.stat{background:#ffd23f;color:#141a4a}
+.t3.stat .big{position:absolute;left:6%;top:10%;font-family:'Space Grotesk';font-weight:700;font-size:17cqw;line-height:1;color:#2541e8}
+.t3.stat h4{position:absolute;left:6%;right:30%;top:57%;font-size:4.3cqw}
+.t3.stat .s{position:absolute;left:6%;bottom:7%;font-size:1.9cqw}
+.t3.stat .b3{width:30cqw;height:30cqw;right:-8cqw;bottom:-8cqw;background:#ff7ac6}
+.t3.story{background:#fff;color:#141a4a}
+.t3.story h4{position:absolute;left:6%;right:6%;top:9%;font-size:4.8cqw}
+.t3.story .steps{position:absolute;left:6%;right:6%;top:40%;display:flex;gap:2cqw}
+.t3.story .steps div{flex:1;border-radius:2cqw;padding:2cqw;font-size:2.2cqw;font-weight:600}
+.t3.story .steps div:nth-child(1){background:#2541e8;color:#fff}
+.t3.story .steps div:nth-child(2){background:#ff7ac6}
+.t3.story .steps div:nth-child(3){background:#ffd23f}
+.t3.story .steps b{display:block;font-family:'Space Grotesk';font-size:4.6cqw}
+
+/* ===== template 4: Quiet Editorial ===== */
+.t4{background:#fbfbfa;color:#16181d;font-family:Inter,sans-serif}
+.t4 h4{font-family:'Instrument Serif',serif;font-weight:400;margin:0;line-height:1}
+.t4.cover h4{position:absolute;left:7%;right:7%;top:18%;font-size:10cqw}
+.t4.cover h4 i{color:#0e6b66}
+.t4.cover .rule{position:absolute;left:7%;right:7%;top:66%;border-top:.25cqw solid #16181d}
+.t4.cover p{position:absolute;left:7%;right:7%;top:70%;font-size:2.3cqw;margin:0;display:flex;justify-content:space-between;gap:2cqw}
+.t4.stat{background:#0e6b66;color:#f4f7f6}
+.t4.stat .big{position:absolute;left:7%;top:10%;font-family:'Instrument Serif';font-size:20cqw;line-height:1}
+.t4.stat h4{position:absolute;left:7%;right:10%;top:58%;font-size:5cqw}
+.t4.stat .s{position:absolute;left:7%;bottom:7%;font-size:1.9cqw;color:#cfe3e1}
+.t4.story .num{position:absolute;left:7%;top:10%;font-size:2cqw;color:#0e6b66;font-weight:600}
+.t4.story h4{position:absolute;left:7%;right:7%;top:20%;font-size:6.4cqw}
+.t4.story p{position:absolute;left:7%;right:30%;top:60%;font-size:2.4cqw;line-height:1.45;margin:0;color:#3c4048}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <span class="status">Draft v1 for your review · 16 Dec 2026</span>
+      <h1>LinkedIn: From Campus to Career</h1>
+      <p>A 50-slide, 120-minute workshop for university students. Every statistic on the slides carries a named source and date. Popular numbers with no traceable source are listed separately so we drop them.</p>
+      <ul class="asks">
+        <li><b>Pick a template</b> from the four rendered options below.</li>
+        <li><b>Confirm 5 story facts</b> that I could not verify from your notes.</li>
+        <li><b>Answer 4 setup questions</b>: duration, audience, feel, deliverable.</li>
+      </ul>
+    </div>
+    <svg class="journey" viewBox="0 0 560 360" role="img" aria-label="Six-step journey from zero LinkedIn presence to career opportunities, drawn as rising stairs">
+      <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1a6bb3"/><stop offset="1" stop-color="#7fc4ff"/></linearGradient></defs>
+      <g font-family="Literata, Georgia, serif" font-size="14" fill="#fff">
+        <rect x="10"  y="290" width="85" height="60"  rx="4" fill="url(#g)" opacity=".55"/>
+        <rect x="100" y="245" width="85" height="105" rx="4" fill="url(#g)" opacity=".62"/>
+        <rect x="190" y="200" width="85" height="150" rx="4" fill="url(#g)" opacity=".7"/>
+        <rect x="280" y="155" width="85" height="195" rx="4" fill="url(#g)" opacity=".8"/>
+        <rect x="370" y="110" width="85" height="240" rx="4" fill="url(#g)" opacity=".9"/>
+        <rect x="460" y="65"  width="90" height="285" rx="4" fill="#fff"/>
+        <text x="16"  y="280">Zero</text><text x="16" y="264" font-size="12" opacity=".8">1</text>
+        <text x="106" y="235">Profile</text><text x="106" y="219" font-size="12" opacity=".8">2</text>
+        <text x="196" y="190">Potential</text><text x="196" y="174" font-size="12" opacity=".8">3</text>
+        <text x="286" y="145">Connect</text><text x="286" y="129" font-size="12" opacity=".8">4</text>
+        <text x="376" y="100">Noticed</text><text x="376" y="84" font-size="12" opacity=".8">5</text>
+        <text x="466" y="55" font-weight="700">Opportunity</text><text x="466" y="39" font-size="12" opacity=".8">6</text>
+        <text x="470" y="120" fill="#0b4f8a" font-size="13">Start before</text>
+        <text x="470" y="138" fill="#0b4f8a" font-size="13">you need it</text>
+      </g>
+      <path d="M30 300 C150 250, 300 170, 500 80" stroke="#ffe14d" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+      <circle cx="500" cy="80" r="7" fill="#ffe14d"/>
+    </svg>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#changes">What changed</a>
+  <a href="#trends">2025–26 trends</a>
+  <a href="#evidence">Evidence bank</a>
+  <a href="#outline">50-slide outline</a>
+  <a href="#stories">Your stories</a>
+  <a href="#exercises">Exercises</a>
+  <a href="#templates">Templates</a>
+  <a href="#decisions">Decisions</a>
+</nav>
+
+<section class="band" id="changes">
+  <div class="wrap">
+    <h2>What changed from the earlier draft</h2>
+    <div class="kpis" id="kpis"></div>
+    <p style="margin-top:18px">The earlier outline was sound but generic. This version keeps its five chapters and adds three things you asked for: a source on every number, a chapter-level update on how LinkedIn itself changed in 2025–2026, and a clear line between opportunities that LinkedIn actually opened for you and those that came through other channels. It also reuses what already works in your USM deck: the hiring-funnel walk-through, the dating-app analogy for profiles, and the "Job · Mentor · High-quality connections" frame.</p>
+  </div>
+</section>
+
+<section class="band" id="trends" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>Six LinkedIn shifts from 2025–2026 that belong in the deck</h2>
+    <p class="note">Each one is tied to the slide it changes. Sources are linked under each card.</p>
+    <div class="trends" id="trendList"></div>
+  </div>
+</section>
+
+<section class="band" id="evidence">
+  <div class="wrap">
+    <h2>Evidence bank: only verified numbers go on slides</h2>
+    <div class="story" style="background:var(--soft);border-left:4px solid var(--red);margin:0 0 16px"><b>Honest caveat.</b> This session’s network could not open news.linkedin.com, business.linkedin.com, datareportal.com or dosm.gov.my. Every figure below is traced to a named page and URL, but was read from search excerpts of that page, not the page itself. Before the final build I need to re-check each one, or you can click through. Two conflicts to settle: LinkedIn’s own page says 1.3B+ members while an Oct 2026 report says 1.4B+; and AI job search daily users are 1.3M (Jan 2026) in one source and 10M (Oct 2026) in a repost.</div>
+    <p class="note"><span class="tag t-ok">Primary source</span> LinkedIn, DOSM or MOHE’s own release · <span class="tag t-sec">Secondary</span> reported by media; use with attribution · <span class="tag t-old">Dated</span> older than 2025, show the year · <span class="tag t-no">Drop</span> widely shared, no traceable source.</p>
+    <div class="scroll"><table class="stack" id="evTable"><thead><tr><th>#</th><th>Figure</th><th>Source</th><th>Status</th><th>Slide</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="band" id="outline" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>The 50 slides, chapter by chapter</h2>
+    <p class="note">Timing for a 120-minute session. <span class="pill p-new">New</span> changed for 2025–26 trends · <span class="pill p-story">Story</span> your personal story · <span class="pill p-ex">Exercise</span> hands-on.</p>
+    <div class="timebar" id="timebar"></div>
+    <div class="chapters" id="chapters"></div>
+  </div>
+</section>
+
+<section class="band" id="stories">
+  <div class="wrap">
+    <h2>Your stories: what LinkedIn did, and what it didn't</h2>
+    <p>Students trust honesty more than a perfect arc. Your first job came from a competition, not LinkedIn. Your Singapore move did come from one LinkedIn message. Saying both out loud is the strongest version of the talk.</p>
+    <div class="storygrid" id="storyGrid"></div>
+  </div>
+</section>
+
+<section class="band" id="exercises" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>Three exercises, about 25 minutes in total</h2>
+    <div class="ex" id="exList"></div>
+  </div>
+</section>
+
+<section class="band" id="templates">
+  <div class="wrap">
+    <h2>Four templates, rendered so you can see them</h2>
+    <p>Each shows the same three slides: cover, a statistic and a story moment. Swipe or use the buttons. All eight fonts are free Google Fonts and work in Google Slides; for PowerPoint, install them or I embed them on export.</p>
+    <div id="tplList"></div>
+  </div>
+</section>
+
+<section class="band" id="decisions" style="background:var(--ink);color:var(--bg)">
+  <div class="wrap">
+    <h2>Decisions I need from you</h2>
+    <div class="ex" id="decList" style="--line:rgba(127,127,127,.4)"></div>
+    <p style="margin-top:20px;color:inherit;opacity:.85">Once these are settled I build the 50 slides with speaker notes, the separate presenter script with timings, and a one-page exercise handout.</p>
+  </div>
+</section>
+
+<section class="band" id="sources">
+  <div class="wrap">
+    <h2>All sources</h2>
+    <ol id="srcList" class="src" style="font-size:14.5px;padding-left:1.4em"></ol>
+    <p class="note">Your own stories come from your Notion pages "Story Bible" and "Henley Alumni Feature", and your earlier decks "USM LinkedIn Personal Branding" and "From Zero to Launch".</p>
+  </div>
+</section>
+
+<script>
+{
+/* DATA_START */
+const SRC=[
+ {id:'s1',t:'About LinkedIn: statistics',pub:'LinkedIn Pressroom',date:'live page, undated',url:'https://news.linkedin.com/about-us#Statistics'},
+ {id:'s2',t:'Q3 earnings and business highlights',pub:'LinkedIn News',date:'30 Apr 2026',url:'https://news.linkedin.com/2026/Q3-Earnings-Highlights'},
+ {id:'s3',t:'LinkedIn increases user time, members and creator ads',pub:'Social Media Today',date:'Oct 2026',url:'https://socialmediatoday.com/news/linkedin-increases-user-time-members-and-creator-ads/873266'},
+ {id:'s4',t:'Digital 2026: Malaysia',pub:'DataReportal / Kepios',date:'late 2025',url:'https://datareportal.com/reports/digital-2026-malaysia'},
+ {id:'s5',t:'LinkedIn’s 2026 Grad’s Guide',pub:'LinkedIn News',date:'15 Apr 2026',url:'https://news.linkedin.com/2026/Grads-Guide-2026'},
+ {id:'s6',t:'Verified skills and tools to navigate the job search',pub:'LinkedIn News',date:'Jan 2026',url:'https://news.linkedin.com/2026/Professional_Edge_Skills_Verified'},
+ {id:'s7',t:'Hiring Assistant now globally available',pub:'LinkedIn News',date:'Sep 2025',url:'https://news.linkedin.com/2025/hiring-assistant-globally-available'},
+ {id:'s8',t:'Verified: LinkedIn crosses 100M member milestone',pub:'LinkedIn News',date:'Dec 2025',url:'https://news.linkedin.com/2025/verified--linkedin-crosses-100m-member-milestone'},
+ {id:'s9',t:'How LinkedIn is improving the feed',pub:'LinkedIn News',date:'2026',url:'https://news.linkedin.com/2026/ImprovingTheFeed'},
+ {id:'s10',t:'Work Change Report: skills for jobs set to change 70% by 2030',pub:'LinkedIn News',date:'2025',url:'https://news.linkedin.com/2025/work-change-report-2025'},
+ {id:'s11',t:'A new world of work (Davos release)',pub:'LinkedIn News',date:'Jan 2026',url:'https://news.linkedin.com/2026/2026-Davos-Press-Release'},
+ {id:'s12',t:'Skills on the Rise 2026',pub:'LinkedIn News',date:'2026',url:'https://news.linkedin.com/2026/Skills-on-the-rise-2026'},
+ {id:'s13',t:'Future of Recruiting 2025 (PDF)',pub:'LinkedIn Talent Solutions',date:'2025',url:'https://business.linkedin.com/content/dam/me/business/en-us/talent-solutions/resources/pdfs/future-of-recruiting-2025.pdf'},
+ {id:'s14',t:'LinkedIn research: talent and job seekers in 2026',pub:'LinkedIn News',date:'Jan 2026',url:'https://news.linkedin.com/2026/LinkedIn-Research-Talent-2026'},
+ {id:'s15',t:'Gen Z professionals: 72% lack confidence to turn contacts into opportunities',pub:'LinkedIn News',date:'Sep 2026',url:'https://news.linkedin.com/2026/linkedin-research-gen-z-professionals-are-becoming-key-business-decision-makers-yet-72-lack-confidence-to-turn-contacts-into-career-opportunities'},
+ {id:'s16',t:'Profile photo tips',pub:'LinkedIn Official Blog',date:'14 Mar 2017',url:'https://blog.linkedin.com/2017/march/14/linkedin-profile-photo-tips-introducing-photo-filters-and-editing'},
+ {id:'s17',t:'The benefits of sharing that you’re #OpenToWork',pub:'LinkedIn Official Blog',date:'29 Oct 2020',url:'https://blog.linkedin.com/2020/october/29/the-benefits-of-sharing-with-your-community-you-re-open-to-work'},
+ {id:'s18',t:'Graduates Statistics 2024',pub:'DOSM',date:'31 Oct 2025',url:'https://dosm.gov.my/portal-main/release-content/graduates-statistics-2024'},
+ {id:'s19',t:'Graduate employability at 92.3%',pub:'Bernama',date:'8 Dec 2026',url:'https://bernama.com/en/news.php?id=2645485'},
+ {id:'s20',t:'LinkedIn CEO: job seekers send 30% more applications than pre-pandemic',pub:'Fortune',date:'30 Sep 2026',url:'https://fortune.com/2026/09/30/linkedin-ceo-dan-shapero-says-job-seekers-sending-out-30-more-applications-pre-pandemic-harder-know-who-can-do-job/'},
+ {id:'s21',t:'LinkedIn amps up vertical video as uploads jump 36%',pub:'TechCrunch',date:'4 Feb 2025',url:'https://techcrunch.com/2025/02/04/linkedin-amps-up-vertical-video-tools-as-uploads-jump-36'},
+ {id:'s22',t:'LinkedIn’s new AI tools help job seekers find better-fit roles',pub:'Fast Company',date:'2025',url:'https://www.fastcompany.com/91329471/linkedins-new-ai-tools-help-jobseekers-find-better-fit-roles'},
+ {id:'s23',t:'Talent campaign: HR professionals on application quality',pub:'LinkedIn News',date:'Jan 2025',url:'https://news.linkedin.com/2025/talent-campaign-b2b-press-release'},
+ {id:'s24',t:'AI-powered people search for Premium (US)',pub:'LinkedIn News',date:'Nov 2025',url:'https://news.linkedin.com/2025/LinkedIn-Introduces-New-AI-Powered-People-Search-Experience-to-Premium-Subscribers-in-the-US'}
+];
+const EV=[
+ {f:'1.3 billion+ members; about 8,200 job applications every minute',src:'s1',st:'p',slide:'4'},
+ {f:'1.4 billion+ members and time spent up 15% year on year, reported with Microsoft’s Oct 2026 results',src:'s3',st:'s',slide:'4 (only if LinkedIn confirms)'},
+ {f:'About 10.0 million LinkedIn members in Malaysia, 37.4% of adults (ad reach, not active users)',src:'s4',st:'s',slide:'4'},
+ {f:'Malaysia graduates 2024: unemployment 3.2%; skill-related underemployment 32.2%; 66.0% for graduates aged 24 and under',src:'s18',st:'p',slide:'5'},
+ {f:'US entry-level hiring down 6% year on year',src:'s5',st:'p',slide:'5'},
+ {f:'US applicants per open role doubled since spring 2022; nearly 80% of job seekers feel unprepared for 2026',src:'s14',st:'p',slide:'5'},
+ {f:'44% of Gen Z (US, aged 18–29) say not having the right network is the biggest barrier to an entry-level job',src:'s5',st:'p',slide:'7'},
+ {f:'Applicants with a connection at the company are nearly 7x more likely to be hired; only 11% of Gen Z applications have one; 72% of Gen Z lack confidence turning contacts into opportunities',src:'s15',st:'p',slide:'31, 32'},
+ {f:'Job seekers send 30% more applications than before the pandemic (LinkedIn CEO)',src:'s20',st:'s',slide:'6'},
+ {f:'73% of US HR professionals say fewer than half of applications meet all the criteria',src:'s23',st:'p',slide:'29'},
+ {f:'93% of hiring professionals say accurately assessing skills is crucial to quality of hire; firms doing the most skills-based searches are 12%+ more likely to make a quality hire',src:'s13',st:'p',slide:'18, 28'},
+ {f:'Skills used in most jobs will change by about 70% by 2030',src:'s10',st:'p',slide:'18'},
+ {f:'US jobs requiring AI literacy up 70% year on year',src:'s11',st:'p',slide:'30'},
+ {f:'AI job search: global in 5 languages, 1.3M+ members a day, 25M+ searches a week',src:'s6',st:'p',slide:'42'},
+ {f:'100M+ members verified; verified members get up to 60% more profile views',src:'s8',st:'p',slide:'19'},
+ {f:'Original posts up 14% and knowledge-oriented comments up 11% year on year',src:'s2',st:'p',slide:'37'},
+ {f:'Video uploads up 36% year on year (early 2025)',src:'s21',st:'s',slide:'38'},
+ {f:'Hiring Assistant: recruiters reach interview-quality applicants 33% faster, reviewing 83% fewer profiles (LinkedIn’s claim)',src:'s3',st:'s',slide:'41'},
+ {f:'A profile photo brings up to 21x more profile views and 9x more connection requests',src:'s16',st:'old',slide:'10 (show "LinkedIn, 2017")'},
+ {f:'#OpenToWork frame: 40% more likely to get recruiter InMails (a correlation, not cause)',src:'s17',st:'old',slide:'42 (show "LinkedIn, 2020")'},
+ {f:'"Only 1% of users post weekly"',note:'No LinkedIn source; traces to 2019 third-party data',st:'no'},
+ {f:'"A comment is worth 2x / 5x / 15x a like"',note:'Third-party tool studies only',st:'no'},
+ {f:'"4x more likely to be hired with a referral"',note:'Original 2018 claim was about hearing back, not being hired',st:'no'},
+ {f:'"36x more messages with a photo", "5+ skills get 17x views"',note:'No primary source found',st:'no'},
+ {f:'Gen Z share of LinkedIn users (15% to 28.7%)',note:'Blogs disagree; no LinkedIn figure',st:'no'},
+ {f:'"360Brew", "dwell time", "depth score" as named ranking signals',note:'Third-party blogs only; LinkedIn has not named them',st:'no'}
+];
+const TRENDS=[
+ {h:'Job search now understands plain sentences',p:'Students can type "entry-level fintech roles in KL for a finance graduate" instead of juggling filters. It went global in five languages in January 2026, and a Job Match bar shows how well a profile fits a role (Premium).',use:'Slide 42 becomes a live demo, with a reminder that the match reads your profile, so a thin profile matches badly.',src:['s6','s22']},
+ {h:'Recruiters now search with AI and by skills',p:'LinkedIn’s Hiring Assistant agent became globally available in 2025, and recruiters say assessing skills is what matters most. US demand for AI literacy in job requirements rose 70% in a year.',use:'Slides 17, 29 and 41: write skills and keywords into your headline, About and experience so both people and AI find you.',src:['s7','s13','s11']},
+ {h:'Verification is the new trust signal',p:'Over 100 million members are verified, and LinkedIn says verified members get up to 60% more profile views. Since January 2026, some AI tools issue verified skills based on real product usage.',use:'Slide 19: get verified, and list tools you actually use.',src:['s8','s6']},
+ {h:'The feed rewards substance, not bait',p:'In 2026 LinkedIn moved to AI-based feed ranking that reads what a post is about and cuts "comment to agree" bait. Knowledge-oriented comments grew 11%.',use:'Slides 35 and 37: for introverts, a thoughtful comment is a legitimate strategy, not a lesser one.',src:['s9','s2']},
+ {h:'Video keeps growing, but it is optional',p:'Video uploads rose 36% year on year in early 2025, and LinkedIn keeps investing in its video feed.',use:'Slide 38: show one simple student video format; say clearly that text and photos still work.',src:['s21']},
+ {h:'The entry-level squeeze makes networks matter more',p:'US entry-level hiring fell 6%, applicants per role doubled since 2022, and a connection at the company makes hiring nearly 7x more likely. In Malaysia, 66% of graduates aged 24 and under work below their qualification.',use:'Slides 5, 7 and 31: the "why now" for the whole talk.',src:['s5','s14','s15','s18']}
+];
+const STAT={big:'7×',label:'more likely to be hired when you have a connection at the company',src:'LinkedIn research, Sep 2026 · US survey'};
+/* DATA_END */
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const srcLink=id=>{const s=SRC.find(x=>x.id===id);return s?`<a href="${esc(s.url)}">${esc(s.pub)}, ${esc(s.date)}</a>`:''};
+
+const KPIS=[['50','slides in 5 chapters'],['120','minutes, incl. 25 for exercises'],['10','organiser questions mapped'],[String(EV.filter(e=>e.st!=='no').length),'sourced figures, '+EV.filter(e=>e.st==='no').length+' dropped'],['6','story moments, fact-checked']];
+document.getElementById('kpis').innerHTML=KPIS.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+
+document.getElementById('trendList').innerHTML=TRENDS.map(t=>`<div class="trend"><h3>${esc(t.h)}</h3><p>${esc(t.p)}</p><p class="use">On the slides: ${esc(t.use)}</p><div class="src">${t.src.map(srcLink).join(' · ')}</div></div>`).join('');
+
+const ST={p:['t-ok','Primary source'],s:['t-sec','Secondary'],old:['t-old','Dated'],no:['t-no','Drop']};
+document.querySelector('#evTable tbody').innerHTML=EV.map((e,i)=>`<tr><td>E${i+1}</td><td>${esc(e.f)}</td><td>${e.src?srcLink(e.src):esc(e.note||'')}</td><td><span class="tag ${ST[e.st][0]}">${ST[e.st][1]}</span></td><td>${esc(e.slide||'—')}</td></tr>`).join('');
+
+const CH=[
+ {n:'Chapter 1 · Why LinkedIn, why now',r:'1–8',m:15,c:'#0b4f8a',obj:'Students see LinkedIn as a reputation they build now, not a job board they open in final year.',q:'Q1, Q2',
+  s:[['Cover: LinkedIn: From Campus to Career',''],['Hands up: who has a LinkedIn profile? Who has posted?','Live poll; sets the baseline'],['Who I am, and where I was 5 years ago','Failed online assessments, no replies','story'],['LinkedIn in 2026: what it is now','Members, Malaysia reach, AI job search','new'],['Why students should care before graduation','Entry-level hiring is tighter; evidence beats grades alone','new'],['Your CV vs your LinkedIn profile','A CV is sent; a profile is found'],['The opportunity gap','Two students, same CGPA, different visibility'],['Start before you need it','The one idea to remember']]},
+ {n:'Chapter 2 · Build a profile that gets found',r:'9–20',m:30,c:'#c1121f',obj:'A complete, keyword-rich profile that AI search and recruiters can read.',q:'Q1, Q3',
+  s:[['Anatomy of a strong student profile','Annotated example'],['Profile photo: a phone and a window is enough',''],['Banner: say what you are interested in',''],['Headline: beyond "Student at ABC University"',''],['Exercise 1: write your headline (3 min)','','ex'],['About: the dating-app test','From your USM deck: what makes someone swipe right'],['Education: coursework, awards, societies',''],['Experience without a full-time job','Part-time, internships, RUMSA-style roles','story'],['Projects: assignments become portfolio',''],['Skills: why they now matter more than ever','Skills-based search and AI matching','new'],['Credibility: recommendations and verification','Verified badge, recommendations','new'],['Before vs after: one profile, rebuilt','']]},
+ {n:'Chapter 3 · Stand out without experience',r:'21–30',m:20,c:'#2a7a4b',obj:'Turn campus life into evidence of initiative and results.',q:'Q2, Q4, Q5',
+  s:[['You do not need 5 years of experience',''],['Campus is your first portfolio',''],['Clubs, committees, leadership',''],['CIMB 3D Conquest: 715 teams, won on the Q&A','How one competition became a job offer','story'],['Volunteering counts',''],['Show results, not responsibilities','Numbers and outcomes'],['Exercise 2: challenge → action → result (7 min)','','ex'],['What recruiters actually look for','Recruiter survey data','new'],['What makes someone stand out in your field','Curiosity, ownership, consistency'],['Your edge: degree + proof + personality','']]},
+ {n:'Chapter 4 · Network and post, even as an introvert',r:'31–40',m:25,c:'#6a3fb0',obj:'Build real relationships; post about learning, not about being an influencer.',q:'Q6',
+  s:[['Job · Mentor · High-quality connections','Your three reasons, from the USM deck'],['Who to connect with: alumni first','Alumni tool, recruiters, hiring managers'],['The connection request that works',''],['The message that took me to Singapore','Nov 2021, one message to a recruiter','story'],['Networking for introverts: comment before you post',''],['What students can post','Projects, reflections, lessons'],['How the feed ranks posts in 2025–26','Expertise and meaningful comments over reach hacks','new'],['Video and carousels: worth it for students?','','new'],['Consistency beats volume','The LinkedIn Gang Coffee Talks, 2021','story'],['Five networking mistakes','']]},
+ {n:'Chapter 5 · Turn it into opportunities',r:'41–50',m:30,c:'#b5651d',obj:'Search smarter, reach out well, follow up without being pushy.',q:'Q4, Q7–Q10',
+  s:[['How recruiters use LinkedIn now','AI-assisted recruiter search','new'],['Job search in plain language','AI-powered job search, Job Match','new'],['Find companies before they post jobs',''],['Find the hiring manager',''],['Exercise 3: your first outreach message (8 min)','','ex'],['Follow up without being pushy',''],['Common mistakes students make',''],['What LinkedIn did, and did not do, for me','Honest scorecard of your career','story'],['Your 30-day plan','Week by week'],['Start before you are ready · Q&A','']]}
+];
+const tot=CH.reduce((a,c)=>a+c.m,0);
+document.getElementById('timebar').innerHTML=CH.map((c,i)=>`<div style="width:${c.m/tot*100}%;background:${c.c}" title="${esc(c.n)}">Ch${i+1} · ${c.m}m</div>`).join('');
+let k=0;
+document.getElementById('chapters').innerHTML=CH.map(c=>`<div class="ch"><div class="meta"><h3>${esc(c.n)}</h3><p class="time">Slides ${c.r} · ${c.m} min</p><p>${esc(c.obj)}</p><p>Answers organiser ${esc(c.q)}</p></div><ol class="slides">${c.s.map(s=>{k++;const p=s[2]==='new'?'<span class="pill p-new">New</span>':s[2]==='story'?'<span class="pill p-story">Story</span>':s[2]==='ex'?'<span class="pill p-ex">Exercise</span>':'';return `<li><i>${k}</i><span>${esc(s[0])}${p}${s[1]?`<em>${esc(s[1])}</em>`:''}</span></li>`}).join('')}</ol></div>`).join('');
+
+const STORIES=[
+ {h:'Where I was in 2019',via:'other',v:'Context, not LinkedIn',p:'Applied widely, failed many online assessments, few replies. This is the honest opening that makes students lean in.',s:'Slide 3'},
+ {h:'RUMSA Education Officer',via:'other',v:'Campus, not LinkedIn',p:'Co-founded the RUMSA Instagram with Eunice and Hassan. Use it as proof that student roles are real experience on a profile.',s:'Slide 16'},
+ {h:'CIMB 3D Conquest, 2019',via:'other',v:'Competition, not LinkedIn',p:'715 teams, 2,500+ students, 200 ASEAN universities. Regional champion: USD 8,000, a Silicon Valley trip and the CIMB job offer. Won on the monetisation Q&A.',s:'Slide 24'},
+ {h:'The message that moved me to Singapore',via:'li',v:'LinkedIn-driven',p:'November 2021: one message to a SeaMoney recruiter. Three interviews on 27 Dec, 4 Jan and 7 Jan. Offer on the third day of Chinese New Year.',q:'"Thanks for connecting! I am interested to find out the expectations for a PM in SeaMoney. Currently, I have 2.5 years of experience in financial services industry. Appreciate if you could share more information or where I could learn more about the role."',s:'Slide 34'},
+ {h:'The LinkedIn Gang Coffee Talks, 2021',via:'li',v:'LinkedIn-driven',p:'A small creator circle of informal online conversations. Lesson for introverts: community beats the algorithm.',s:'Slide 39'},
+ {h:'Paying it forward',via:'li',v:'Partly LinkedIn',p:'USM workshop and university sharings. Show that a profile is also how others find you to help them.',s:'Slides 48, 50'}
+];
+document.getElementById('storyGrid').innerHTML=STORIES.map(s=>`<div class="story"><div class="via ${s.via}">${esc(s.v)} · ${esc(s.s)}</div><h3>${esc(s.h)}</h3><p style="font-size:15.5px;margin:0">${esc(s.p)}</p>${s.q?`<blockquote>${esc(s.q)}</blockquote>`:''}</div>`).join('')+
+`<div class="story" style="background:var(--bg);border:2px solid var(--red)"><div class="via check">Please confirm before I build</div><h3>Five details I could not verify</h3><ol style="font-size:15px;padding-left:1.2em;margin:0">
+<li>"BLEIS" from the earlier draft: what is it, and what was your role?</li>
+<li>The earlier draft says you won a Malaysia in-country round as well as the regional title. Your notes only show the regional win.</li>
+<li>Your Henley feature says you have mentored "for 15 years". That cannot be right; what is the real number and programme?</li>
+<li>Your title on the slide: Product Manager or Senior Product Manager at Monee?</li>
+<li>Which recruiter or team you can name, if any, for the SeaMoney story; or keep it anonymous.</li></ol></div>`;
+
+const EX=[
+ {n:'Exercise 1 · Chapter 2 · 3 min',h:'Write your headline',p:'Students rewrite their headline in three parts: what you study, what you are exploring, what you can already show.',b:'Student at ABC University',a:'Finance undergraduate | Exploring fintech and digital banking | Won CIMB 3D Conquest 2019'},
+ {n:'Exercise 2 · Chapter 3 · 7 min',h:'Challenge → action → result',p:'Pick one project, club role or job. Write one line each: the challenge, what you personally did, the outcome with a number.',b:'Member of event committee',a:'Ran sign-ups for a 300-person career fair; cut queue time by moving registration online'},
+ {n:'Exercise 3 · Chapter 5 · 8 min',h:'Your first outreach message',p:'Write a connection note under 300 characters to an alumnus. Swap with a neighbour and check: is it specific, is it short, does it ask for something small?',b:'Hi, can you refer me for a job?',a:'Hi Aisyah, I’m a Year 2 finance student at UM. Your move from audit to product caught my eye. Could I ask you two questions about it?'}
+];
+document.getElementById('exList').innerHTML=EX.map(e=>`<div><b class="n">${esc(e.n)}</b><h3>${esc(e.h)}</h3><p style="font-size:15.5px">${esc(e.p)}</p><p class="ba"><s>${esc(e.b)}</s><br>${esc(e.a)}</p></div>`).join('')+'<p class="note" style="grid-column:1/-1;margin:0">The headline in Exercise 1 is your own; the other "after" lines are illustrative samples.</p>';
+
+const st=STAT;
+const TPL=[
+ {id:'t1',name:'Clean Professional',fonts:'Plus Jakarta Sans ExtraBold for titles · Inter for body',sw:['#0a66c2','#0b1b2b','#eef3f8','#ffffff'],feel:'Close to LinkedIn’s own look: calm, credible, corporate.',fit:'Organisers who expect a "career centre" style; strongest on how-to slides.',risk:'Looks like many corporate decks; students may tune out by slide 30. Avoid copying LinkedIn’s logo.',
+  slides:[`<div class="sl t1 cover"><div class="panel"></div><div class="mark"></div><span class="k">Workshop · 120 min</span><h4>LinkedIn: From Campus to Career</h4><p>Build your presence, network and opportunities before graduation</p></div>`,
+  `<div class="sl t1 stat"><div class="big">${esc(st.big)}</div><h4>${esc(st.label)}</h4><span class="s">${esc(st.src)}</span></div>`,
+  `<div class="sl t1 story"><h4>One message changed my career path</h4><div class="cols"><div><b>Nov 2021</b>One LinkedIn message to a recruiter</div><div><b>3</b>interviews in 11 days</div><div><b>CNY</b>offer on day three</div></div></div>`]},
+ {id:'t2',name:'Bold Story',rec:1,fonts:'Archivo Black for titles · DM Sans for body',sw:['#0d0d0d','#ffe14d','#ffffff'],feel:'Big type, one message per slide, black, white and a highlighter yellow. Feels like your own posts.',fit:'Storytelling-led talk; readable from the back row; stats hit hard.',risk:'Needs discipline: more than ~15 words per slide breaks the style. Notes carry the detail.',
+  slides:[`<div class="sl t2 cover"><h4>From <mark>campus</mark> to career.</h4><p>LinkedIn for university students: build it before you need it.</p><span class="who">Edward Ng<br>Product, fintech</span></div>`,
+  `<div class="sl t2 stat"><div class="big">${esc(st.big)}</div><h4>${esc(st.label)}</h4><span class="s">${esc(st.src)}</span></div>`,
+  `<div class="sl t2 story"><div class="q">"Thanks for connecting! I am interested to find out the expectations for a PM in SeaMoney…"</div><h4>One message.<br><span>Three interviews.</span> One offer.</h4></div>`]},
+ {id:'t3',name:'Campus Energy',fonts:'Space Grotesk Bold for titles · Work Sans for body',sw:['#2541e8','#ff7ac6','#ffd23f','#ffffff'],feel:'Bright colour blocks and round shapes. Young, upbeat, playful.',fit:'Year 1–2 audiences, orientation weeks, large halls.',risk:'Less weight for recruiter and data slides; may feel light for final-year students.',
+  slides:[`<div class="sl t3 cover"><div class="blob b1"></div><div class="blob b2"></div><h4>LinkedIn: from campus to career</h4><p>A hands-on workshop for students · 3 exercises</p></div>`,
+  `<div class="sl t3 stat"><div class="blob b3"></div><div class="big">${esc(st.big)}</div><h4>${esc(st.label)}</h4><span class="s">${esc(st.src)}</span></div>`,
+  `<div class="sl t3 story"><h4>How one message got me to Singapore</h4><div class="steps"><div><b>1</b>Connect</div><div><b>2</b>Ask one clear question</div><div><b>3</b>3 interviews, 1 offer</div></div></div>`]},
+ {id:'t4',name:'Quiet Editorial',fonts:'Instrument Serif for titles · Inter for body',sw:['#16181d','#0e6b66','#fbfbfa'],feel:'Magazine-like and reflective. Large serif titles, lots of space, deep teal.',fit:'Matches your reflective voice; strong for the story chapter and closing.',risk:'Thin serif needs a good projector; weaker for dense tutorial slides.',
+  slides:[`<div class="sl t4 cover"><h4>From campus <i>to career</i></h4><div class="rule"></div><p><span>A LinkedIn workshop for students</span><span>Edward Ng</span></p></div>`,
+  `<div class="sl t4 stat"><div class="big">${esc(st.big)}</div><h4>${esc(st.label)}</h4><span class="s">${esc(st.src)}</span></div>`,
+  `<div class="sl t4 story"><span class="num">Story · 2021</span><h4>I had no network in Singapore. I had one message.</h4><p>Short, specific, and it asked for something small: what does this role expect?</p></div>`]}
+];
+const caps=['Cover','Statistic slide','Story slide'];
+document.getElementById('tplList').innerHTML=TPL.map(t=>`<div class="tpl"><div class="tpl-head"><h3>${esc(t.name)}${t.rec?'<span class="rec">Recommended</span>':''}</h3><div class="dots"><button type="button" data-d="${t.id}" data-s="-1" aria-label="Previous slide">‹</button><button type="button" data-d="${t.id}" data-s="1" aria-label="Next slide">›</button></div></div><p class="fonts">${esc(t.fonts)}</p><div class="deck" id="deck-${t.id}">${t.slides.map((s,i)=>`<figure style="margin:0">${s}<figcaption class="cap">${caps[i]}</figcaption></figure>`).join('')}</div><div class="tpl-notes"><div><b>Colours</b><div class="sw">${t.sw.map(c=>`<span style="background:${c}" title="${c}"></span>`).join('')}</div></div><div><b>Feel</b>${esc(t.feel)}</div><div><b>Best for</b>${esc(t.fit)}</div><div><b>Watch out</b>${esc(t.risk)}</div></div></div>`).join('');
+document.getElementById('tplList').addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(!b)return;const d=document.getElementById('deck-'+b.dataset.d);d.scrollBy({left:Number(b.dataset.s)*d.firstElementChild.offsetWidth,behavior:'smooth'})});
+
+const DEC=[
+ ['Template','Bold Story (recommended), Clean Professional, Campus Energy, Quiet Editorial, or a mix such as Bold Story with Quiet Editorial for story slides.'],
+ ['Duration','120 min as planned (your USM session ran 120), or cut to 90 by merging Chapter 3 into Chapter 2 and keeping 2 exercises.'],
+ ['Audience','Mixed Year 1–4, or final-year and fresh graduates. This changes Chapter 5’s weight.'],
+ ['Deliverable','Slides with speaker notes + presenter script + exercise handout, or slides only.'],
+ ['Story facts','The five confirmations in "Your stories".'],
+ ['Language','English slides with English notes, or English slides with Mandarin-mixed speaker notes for you.']
+];
+document.getElementById('decList').innerHTML=DEC.map((d,i)=>`<div><b class="n" style="color:#ff8a92">${i+1}</b><h3>${esc(d[0])}</h3><p style="font-size:15.5px;margin:0">${esc(d[1])}</p></div>`).join('');
+
+document.getElementById('srcList').innerHTML=SRC.map(s=>`<li><a href="${esc(s.url)}">${esc(s.t)}</a> · ${esc(s.pub)} · ${esc(s.date)}</li>`).join('');
+}
+</script>
+</body>
+</html>
