@@ -1,6 +1,6 @@
 # Corporate digital banking benchmark & SGB roadmap
 
-Dec 15, 2026 @Edward Ng
+Dec 15, 2026 @Edward Ng · updated 26 Dec 2026 with a regulatory evidence check
 
 ## Executive summary
 
@@ -19,6 +19,8 @@ Dec 15, 2026 @Edward Ng
 - **Wave 3, 18–36 months: scale the frontier and the corridor.** Tokenised-deposit interoperability, supply chain finance, Shariah transaction banking, Singapore rails if the licence path allows.
 
 The critical path is access controls (#2) and then APIs (#4). Three later builds wait on them. The one decision needed now is the licence path for Singapore rails, by month 6.
+
+A regulatory check of 7 primary sources (26 Dec 2026) supports the sequence: Swift's planned end of MT 940/950 statements in Nov 2028 keeps ISO 20022 reporting in wave 1, Basel trade weights point trade-lite at letters of credit first, and liquidity rules make deposits from operating corporates cheaper to hold than deposits from crypto firms. See *Regulatory evidence check*.
 
 This is an outside-in view built from public sources. Fourteen of SGB's 44 capability cells could not be verified from outside and should be completed internally first.
 
@@ -259,20 +261,20 @@ Score = 0.4 × value + 0.3 × fit + 0.3 × (6 − effort), each on 1–5. Segmen
 
 | # | Initiative | Closes | Segments | Value | Fit | Effort | Score | Gate or dependency | Wave |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Client-money and safeguarding accounts for digital-asset firms: sub-ledgers per end client, Travel Rule data, 24/7 reconciliation | K2, E1 | CEX | 5 | 5 | 2 | 4.7 | Protects the moat; Standard Chartered already offers this | Wave 1 (0–6m) |
+| 1 | Client-money and safeguarding accounts for digital-asset firms: sub-ledgers per end client, Travel Rule data, 24/7 reconciliation | K2, E1 | CEX | 5 | 5 | 2 | 4.7 | Protects the moat; Standard Chartered already offers this. UAE aggregators must hold user funds in bank escrow after 24 hours (CBUAE C 15/2021, Art. 14); the FCA's EES case shows the cost of weak safeguarding | Wave 1 (0–6m) |
 | 2 | Corporate access controls: entitlements, maker-checker, soft token, mobile approvals, payee verification, fraud scoring | B1–B3, L1 | All | 5 | 3 | 2 | 4.1 | Regulatory gate (CBB cyber rules) | Wave 1 (0–6m) |
 | 3 | Digital KYB and multi-entity onboarding with self-service maintenance | A1–A3 | All | 5 | 4 | 3 | 4.1 | Feeds credit data for #7 | Wave 1 (0–6m) |
 | 4 | Developer portal, sandbox and webhooks | J1, J4 | CEX, Large | 4 | 5 | 3 | 4.0 | Needs #2 (API security model) | Wave 1 (0–6m) |
-| 5 | Real-time balances, ISO 20022 statements (camt.053 / MT940), alert centre | C1, C2, L4 | Mid, Large | 4 | 3 | 2 | 3.7 | Regulatory gate (SWIFT ISO 20022) | Wave 1 (0–6m) |
+| 5 | Real-time balances, ISO 20022 statements (camt.053 / MT940), alert centre | C1, C2, L4 | Mid, Large | 4 | 3 | 2 | 3.7 | Regulatory gate: Swift plans to end MT 940/950 coexistence at SR 2028 (Nov 2028); receipt of camt messages from Nov 2027 | Wave 1 (0–6m) |
 | 6 | Bulk and payroll upload, templates, scheduled payments, end-to-end payment tracking | D2–D4 | SME, Mid | 4 | 3 | 2 | 3.7 | None | Wave 1 (0–6m) |
-| 7 | Working-capital credit: receivables- and digital-asset-backed lines, digital credit application | A4, I1 | SME, Mid, CEX | 5 | 5 | 4 | 4.1 | Moved back: needs #3 data, a credit framework and capital | Wave 2 (6–18m) |
+| 7 | Working-capital credit: receivables- and digital-asset-backed lines, digital credit application | A4, I1 | SME, Mid, CEX | 5 | 5 | 4 | 4.1 | Moved back: needs #3 data, a credit framework and capital. Framework checklist: BNM Credit Risk PD, HKMA CR-G-2, PRA ICAA 4.1 | Wave 2 (6–18m) |
 | 8 | FX upgrade: rate alerts, limit orders, forwards | G2, G3 | All | 4 | 4 | 3 | 3.7 | Builds on existing OTC desk | Wave 2 (6–18m) |
 | 9 | Collections automation: payment links, receivables matching, ERP posting | E2, E4 | SME, Mid | 4 | 4 | 3 | 3.7 | Needs #4 | Wave 2 (6–18m) |
-| 10 | Liquidity: multi-entity sweeping, deposit and money-market investment, intraday view | F1–F3 | Large, CEX | 3 | 4 | 3 | 3.3 | Needs #3 and #5 | Wave 2 (6–18m) |
+| 10 | Liquidity: multi-entity sweeping, deposit and money-market investment, intraday view | F1–F3 | Large, CEX | 3 | 4 | 3 | 3.3 | Needs #3 and #5. China pools stay onshore (SAFE, in force 14 Sep 2026): SGB can only serve the offshore leg | Wave 2 (6–18m) |
 | 11 | AI treasury assistant and cash forecasting | L2, C3 | All | 3 | 4 | 3 | 3.3 | Needs #2 (authority model) and #5 (data) | Wave 2 (6–18m) |
 | 12 | Corporate cards through a card-issuing partner | I2 | SME, Mid | 3 | 3 | 2 | 3.3 | Partner choice | Wave 2 (6–18m) |
 | 13 | ERP and host-to-host connectors, SME accounting integration | J2, J3 | Mid, Large | 4 | 3 | 4 | 3.1 | Needs #4 and #5 | Wave 2 (6–18m) |
-| 14 | Trade-lite through a partner: digital LCs, guarantees and invoice finance on the Asia–GCC corridor | H1, H2 | SME, Mid | 4 | 4 | 5 | 3.1 | Moved forward: widest gap (2.7 points) | Wave 2 (6–18m) |
+| 14 | Trade-lite through a partner: digital LCs, guarantees and invoice finance on the Asia–GCC corridor | H1, H2 | SME, Mid | 4 | 4 | 5 | 3.1 | Moved forward: widest gap (2.7 points). Start with trade LCs (20% CCF) and performance guarantees (50%), not acceptances (100%) (Basel CRE20) | Wave 2 (6–18m) |
 | 15 | Tokenised-deposit interoperability and programmable payments (Swift ledger, Kinexys, Partior, MAS BLOOM) | K1, K3, K4 | CEX, Large | 3 | 5 | 4 | 3.3 | Needs #4 | Wave 3 (18–36m) |
 | 16 | Supply chain finance, digital trade documents and embedded lending for platforms | H3, H4, I3 | Mid, Large | 4 | 4 | 5 | 3.1 | Needs #7 and #14 | Wave 3 (18–36m) |
 | 17 | Shariah-compliant digital transaction banking for GCC clients | New | Mid, Large | 3 | 4 | 4 | 3.0 | Optional; validate demand first | Wave 3 (18–36m) |
@@ -342,6 +344,7 @@ The roadmap runs in three waves with two stage gates. Wave 1 fixes what every co
 
 **Gate 1 · month 6:** licence path for Singapore rails decided · access controls pass CBB cyber review · APIs live with 3+ digital-asset clients.
 **Gate 2 · month 18:** credit book live within loss appetite · non-crypto clients ≥ 50% of revenue · ERP connectivity live for 5+ corporates.
+**External deadlines** (if the roadmap starts in Jan 2027): banks must be able to receive camt.052/053 from Nov 2027 (≈ month 11); Swift plans to end MT 940/950/942 coexistence at SR 2028, Nov 2028 (≈ month 23). Both are Swift plans for interbank messages, conditional on adoption.
 
 **What each wave moves, by segment.**
 
@@ -367,6 +370,20 @@ The roadmap runs in three waves with two stage gates. Wave 1 fixes what every co
 
 Build, buy or partner is decided per initiative. Trade-lite (#14), cards (#12) and Singapore rails (#18) are partner-first. Client-money accounts (#1), APIs (#4) and the AI assistant (#11) are build-first: they are where SGB differentiates.
 
+## Regulatory evidence check: 7 primary sources (26 Dec 2026)
+
+Seven findings from a primary-source check on 26 Dec 2026 bear on the roadmap. Each was read on the regulator's or standard-setter's own page unless the confidence column says otherwise. None is a CBB rule: Bahrain's treatment of each point should be confirmed against the CBB Rulebook before it is used externally.
+
+| # | Evidence | Source and date | What it says | What it means for SGB | Confidence |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Swift statement migration | [Swift CBPR+ Phase 2 roadmap v4](https://www.swift.com/sites/default/files/files/cbpr-phase-2-roadmap_detailed_v4-2.pdf), 16 Mar 2026, p. 9 | "End of coexistence planned for SR 2028" (Nov 2028) for MT 940/950 (→ camt.053) and MT 942 (→ camt.052). Banks must be able to receive the new messages from Nov 2027. Swift will not convert MT 9xx to camt | Keeps **#5** in wave 1: ISO 20022 statements must be live well before ≈ month 23 | Seen on page. A plan conditional on adoption; covers interbank messages only, so the link to corporate statements is a reading |
+| 2 | Basel credit conversion factors for trade | [Basel Framework CRE20](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/20/inforce/2026-11-30/published/2026-11-30), in force 30 Nov 2026 | 20%: short-term self-liquidating trade LCs (issuing and confirming bank). 50%: performance bonds, bid bonds, transaction-related standby LCs. 100%: financial standby LCs and acceptances | **#14** trade-lite should start with import/export LCs and performance guarantees, and avoid acceptances and financial standbys early | Seen on page. That CBB applies the same factors is an assumption to check |
+| 3 | Liquidity outflow rates | [HKMA Code of Practice, Cap. 155Q](https://www.hkma.gov.hk/media/eng/regulatory-resources/code-of-practice/GN7292_egn202428497292.pdf), effective 1 Jan 2025 | Operational deposits: 25%. Other corporate unsecured funding: 40% (20% if fully insured). Other wholesale funding: 100% | Deposits from exchanges and other financial firms are expensive to hold liquid; operating accounts of non-crypto corporates are cheaper funding. Supports the Gate 2 non-crypto target | Hong Kong rule, used as a Basel proxy. The 100% for financial firms is an inference |
+| 4 | UAE safeguarding for payment firms | [CBUAE Retail Payment Services and Card Schemes Regulation](https://rulebook.centralbank.ae/en/rulebook/retail-payment-services-and-card-schemes-regulation), C 15/2021, in force | Providers may hold user funds only in transit. Above 24 hours: a separate escrow account with a bank, or an outside insurance policy or bank guarantee | Demand for **#1** in the GCC corridor: UAE payment aggregators need segregated bank accounts | Seen on page. Later amendments not ruled out |
+| 5 | Safeguarding failure case | [FCA press release, Euro Exchange Securities UK](https://www.fca.org.uk/news/press-releases/court-orders-appointment-special-administrators-euro-exchange-securities-uk-limited), 2026 | The FCA stopped the firm's payment and e-money services on 2 Jun 2026; the High Court then appointed special administrators. Cited weaknesses in financial-crime controls and safeguarding | Risk case for **#1**: client-level sub-ledgers and 24/7 reconciliation are core, not optional | Partly found. The amount of client money is not stated |
+| 6 | China cross-border cash pooling | [SAFE notice](https://www.safe.gov.cn/big5/big5/www.safe.gov.cn/safe/2026/0814/27781.html), 13 Aug 2026, in force 14 Sep 2026 | Entry: domestic members' cross-border flows ≥ RMB 700m, or domestic revenue ≥ RMB 1bn and offshore ≥ RMB 200m (halved in free trade zones); at least 3 members. Borrowing quota ≈ 3.5× pooled equity; lending ≈ 0.6×. Financial institutions excluded | **#10**: for China-linked clients SGB can only be the offshore account bank; the onshore pool sits with a Chinese bank | Seen on page. The multipliers are arithmetic from the notice |
+| 7 | Credit-granting standards | [BNM Credit Risk PD](https://www.bnm.gov.my/media/sqvihrp4/pd_credit-risk_dec2024.pdf) (5 Dec 2024) · [HKMA CR-G-2](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20010119-1-EN/CR-G-2.pdf) (current) · [PRA ICAA 4.1](https://www.prarulebook.co.uk/pra-rules/internal-capital-adequacy-assessment/01-01-2027) | Verify purpose and repayment capacity; collateral cannot replace it (BNM 9.3, 9.9). CRO gives an independent view in approvals (BNM 10.4). Relationship managers hold little or no approval authority (HKMA 2.1.5). Reviews at least annually (HKMA 3.2.1). "Sound and well-defined criteria" (PRA 4.1) | Checklist for the **#7** credit framework, a Gate 2 precondition | Mostly seen on page; some clauses tool read. Peer practice, not CBB rules |
+
 ## Risks and open questions
 
 The biggest risk is not a missing feature. It is that SGB's revenue and its correspondent access both depend on one client type that other banks are wary of.
@@ -378,6 +395,8 @@ The biggest risk is not a missing feature. It is that SGB's revenue and its corr
 | Licence perimeter | A Bahrain wholesale licence gives no access to FAST, PayNow or GIRO, and MAS is not issuing new digital bank licences | Decide the partner-bank or Singapore-entity path by Gate 1; keep #18 partner-first |
 | Credit inexperience and capital | SGB has no lending book; a USD 50m raise reported in Nov 2024 has no public close | Start with secured lines (receivables, digital assets); size the book at Gate 2 |
 | Incumbents close the 24/7 gap | Kinexys, Citi Token Services and HSBC TDS now offer 24/7 settlement, including in Singapore and the UAE | Compete on client-money accounts and onboarding speed for firms incumbents decline, not on rails alone |
+| Liquidity cost of digital-asset deposits | Under Basel-style LCR, deposits from financial firms likely carry a 100% outflow, against 25% for operational and 40% for other corporate deposits (HKMA Cap. 155Q code; CBB treatment to confirm) | Grow operating accounts of non-crypto corporates (#5, #9, #13); Gate 2 non-crypto target |
+| Safeguarding failure at a payment-firm client | The FCA put Euro Exchange Securities UK into special administration in 2026 over financial-crime and safeguarding weaknesses | #1 ships with client-level sub-ledgers, 24/7 reconciliation and Travel Rule data from day one |
 | Execution load | 18 initiatives in 36 months for a bank that launched in Nov 2024; core banking vendor unknown | Partner-first for cards, trade-lite and Singapore rails; protect the critical path (#2, #4) |
 
 **Open questions for SGB to answer before the roadmap is locked.**
@@ -389,6 +408,7 @@ The biggest risk is not a missing feature. It is that SGB's revenue and its corr
 - [ ] Confirm whether SGB, as a wholesale bank, can join Bahrain's Fawri+ instant payments.
 - [ ] Upload the HSBC feature list PDF, so the end-state mapping can be checked line by line.
 - [ ] Re-score value, fit and effort for all 18 initiatives with product, risk and finance leads.
+- [ ] Confirm the CBB Rulebook treatment of trade credit conversion factors and LCR outflow rates for deposits from digital-asset firms (evidence rows 2 and 3).
 
 ## Sources
 
@@ -407,6 +427,8 @@ All sources are public and were consulted through 15 Dec 2026. Most pages could 
 **Morgan Stanley:** [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm)
 
 **DBS, UOB, Maybank:** [DBS Annual Report 2025](https://www.dbs.com/annualreports/2025/institutional-banking.html) · [DBS agentic AI](https://www.edb.gov.sg/en/news-and-insights/dbs-rolls-out-agentic-ai-350000-corporate-clients) · [Crypto.com and DBS](https://crypto.com/en/company-news/cryptocom-enhances-fiat-capabilities-in-singapore) · [UOB FY2025 results](https://www.uob.com.sg/uobgroup/newsroom/news-releases/2026/uobgroup-fy25-financial-results.page) · [UOB Infinity](https://www.uob.com.sg/business/digital/infinity/index.page) · [Maybank2E relaunch](https://www.thestar.com.my/business/business-news/2026/06/08/maybank-rolls-out-next-generation-maybank2e-platform) · [Maybank joins MAS BLOOM](https://www.thestar.com.my/business/business-news/2026/08/06/maybank-joins-mas039-bloom-initiative-to-advance-programmable-cross-border-settlements)
+
+**Regulatory evidence (checked 26 Dec 2026):** [Swift CBPR+ roadmap v4](https://www.swift.com/sites/default/files/files/cbpr-phase-2-roadmap_detailed_v4-2.pdf) · [Basel CRE20](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/20/inforce/2026-11-30/published/2026-11-30) · [HKMA LCR code, Cap. 155Q](https://www.hkma.gov.hk/media/eng/regulatory-resources/code-of-practice/GN7292_egn202428497292.pdf) · [CBUAE retail payments regulation](https://rulebook.centralbank.ae/en/rulebook/retail-payment-services-and-card-schemes-regulation) · [FCA, Euro Exchange Securities UK](https://www.fca.org.uk/news/press-releases/court-orders-appointment-special-administrators-euro-exchange-securities-uk-limited) · [SAFE cash pooling notice](https://www.safe.gov.cn/big5/big5/www.safe.gov.cn/safe/2026/0814/27781.html) · [BNM Credit Risk PD](https://www.bnm.gov.my/media/sqvihrp4/pd_credit-risk_dec2024.pdf) · [HKMA CR-G-2](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20010119-1-EN/CR-G-2.pdf) · [PRA ICAA](https://www.prarulebook.co.uk/pra-rules/internal-capital-adequacy-assessment/01-01-2027)
 
 **Peers and market:** [Singapore digital bank results FY2025](https://fintechnews.sg/136072/digital-banking-news-singapore/singapore-digital-bank-profit-fy2025/) · [Green Link Digital Bank profit](https://fintechnews.sg/133935/digital-banking-news-singapore/green-link-digital-bank-profit/) · [Wio Bank FY2025](https://mena.entrepreneur.com/business-news/wio-bank-reports-aed-1-24-billion-revenue-up-55-in-2025) · [McKinsey transaction banking](https://www.mckinsey.com/industries/financial-services/our-insights/charting-a-path-to-increasing-transaction-banking-value-by-50-percent) · [BCG Global Payments 2026](https://www.bcg.com/publications/2026/global-payments-market-outlook-2030) · [McKinsey stablecoin payments](https://www.mckinsey.com/industries/financial-services/our-insights/stablecoins-in-payments-what-the-raw-transaction-numbers-miss) · [AIMA debanking survey](https://www.aima.org/compass/insights/digital-assets/the-debanking-dilemma.html) · [CBB stablecoin module](https://www.cbb.gov.bh/?p=93931) · [CBB open banking](https://www.cbb.gov.bh/media-center/cbb-launches-the-bahrain-open-banking-framework/) · [SWIFT ISO 20022 switch](https://www.swift.com/standards/iso-20022)
 
