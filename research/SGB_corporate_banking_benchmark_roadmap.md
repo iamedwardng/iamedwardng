@@ -1,12 +1,12 @@
 # Corporate digital banking benchmark & SGB roadmap
 
-Dec 15, 2026 @Edward Ng · updated 27 Dec 2026 with a regulatory evidence check and a CBB check
+Dec 15, 2026 @Edward Ng · updated 27 Dec 2026 with a regulatory evidence check, a CBB check (seen on page) and the HSBC feature list itself
 
 ## Executive summary
 
 **SGB should build the base before the next frontier feature.** It leads the market on stablecoin rails and on banking crypto exchanges. It trails the best of 7 benchmark banks by 1.5 points or more (on a 0–3 scale) in 10 of 12 capability domains. Trade and lending are absent.
 
-1. **The end state has three layers, and SGB built them upside down.** The HSBC feature list is layer 1, table stakes. HSBCnet-style treasury tools are layer 2. AI-ready channels, tokenised deposits and crypto-firm banking are layer 3. SGB is strong in layer 3 (SGB Net > USD 20bn a month by Oct 2026, company-reported) but thin in layers 1 and 2.
+1. **The end state has three layers, and SGB built them upside down.** The HSBC feature list is layer 1, table stakes. HSBCnet-style treasury tools are layer 2. AI-ready channels, tokenised deposits and crypto-firm banking are layer 3. SGB is strong in layer 3 (SGB Net > USD 20bn a month by Oct 2026, company-reported and unaudited) but thin in layers 1 and 2.
 2. **The leaders agree on the base and differ at the frontier.** All 7 banks score 2.0–2.7 in almost every domain. Each leads in a different spot: Citi on APIs, DBS on digital assets and AI, HSBC on trade, Standard Chartered on crypto-firm banking.
 3. **SGB's moat is real but narrowing.** Only DBS and Standard Chartered openly bank licensed exchanges. But JPMorgan, Citi and HSBC now run 24/7 tokenised deposits, including in Singapore and the UAE.
 4. **The money is in credit and trade, not payments alone.** Green Link Digital Bank (SGD 16.1m profit) and Wio (AED 622m) earn on lending. ANEXT lost SGD 49.8m in FY2025 on a payments-led model.
@@ -20,9 +20,9 @@ Dec 15, 2026 @Edward Ng · updated 27 Dec 2026 with a regulatory evidence check 
 
 The critical path is access controls (#2) and then APIs (#4). Three later builds wait on them. The one decision needed now is the licence path for Singapore rails, by month 6.
 
-A regulatory check (26–27 Dec 2026) supports the sequence, with one caveat. Swift's planned end of MT 940/950 statements in Nov 2028 keeps ISO 20022 reporting in wave 1. CBB trade weights match Basel and point trade-lite at letters of credit first. CBB liquidity rules make deposits from operating corporates far cheaper to hold than deposits from financial firms. The caveat: CBB puts payment firms' client money with a retail bank, and SGB holds a wholesale licence, so #1 is positioned as settlement accounts until Compliance confirms its eligibility. See *Regulatory evidence check*.
+A regulatory check (26–27 Dec 2026) supports the sequence, with one caveat. Swift's planned end of MT 940/950 statements in Nov 2028 keeps ISO 20022 reporting in wave 1. CBB trade weights match Basel and point trade-lite at letters of credit first. CBB liquidity rules make deposits from operating corporates far cheaper to hold than deposits from financial firms. The caveat: CBB rules put the client money of both payment firms (GR-15.1.2) and crypto-asset licensees (CRA-4.5.4) with a retail bank, and SGB holds a wholesale licence. Yet SGB's own Oct 2026 release offers client money accounts to Rain, a CBB-licensed exchange. Until Compliance explains that case, #1 is positioned as settlement accounts. See *Regulatory evidence check*.
 
-This is an outside-in view built from public sources. Fourteen of SGB's 44 capability cells could not be verified from outside and should be completed internally first.
+This is an outside-in view built from public sources. After a check of SGB's public pages and app listings on 27 Dec 2026, eight of SGB's 44 capability cells still show no public evidence either way and should be completed internally first.
 
 ## Scope and method
 
@@ -95,30 +95,30 @@ Transaction banking is a ≈ USD 1.3tn revenue pool. Gulf–Asia trade is now ab
 2. **Bahrain Open Banking Framework**, extended to corporate customers from Sep 2024. It makes an API layer (#4) a compliance item as well as a product.
 3. **CBB crypto-asset (2019) and stablecoin issuance (Jul 2025) modules.** The CBB treats every crypto transfer as a cross-border wire with full sender and receiver data (Travel Rule). This shapes settlement accounts with client sub-ledgers (#1).
 4. **SWIFT ISO 20022:** the MT–MX coexistence period ended 22 Nov 2025. Structured statements and payment data (#5) are now required, not optional.
-5. **Domestic rails:** Bahrain's Fawri+ instant-payment system runs 24/7, but public sources list only retail banks as participants. Wholesale-bank access is unconfirmed.
+5. **Domestic rails:** Bahrain's Fawri+ instant-payment system runs 24/7. The CBB describes it as serving "all customers of retail banks", SGB is not on BenefitPay's list of affiliated banks, and the World Bank's case study describes indirect participation through a direct bank. No rule found expressly bars or admits wholesale banks; indirect access through a sponsor is the route to test.
 
 Most figures here come from search extracts of the cited pages, because the study environment could not open the pages directly. Re-check each source before external use.
 
 ## End state: what "HSBC-grade" means
 
-The HSBC feature list is the baseline layer of the end state, not the whole of it. It is an SME channel checklist of about 30 features (Business Internet Banking plus the HSBC HK Business Express app, Aug 2023 edition). HSBC's own frontier in 2026 sits two layers above it.
+The HSBC feature list is the baseline layer of the end state, not the whole of it. It is an SME channel checklist of 82 functions in 12 groups (Business Internet Banking plus the HSBC HK Business Express app, Aug 2026 edition): 26 on both channels, 48 web only and 8 mobile only. HSBC's own frontier in 2026 sits two layers above it.
 
-**Caveat on the source.** The study environment could not open the HSBC PDF: its host was blocked. The feature list below is rebuilt from HSBC Hong Kong product pages and indexed extracts of the Chinese editions of the same PDF. Group names are inferred. Uploading the PDF would let it be checked line by line.
+**Source.** The [HSBC CMB Digital Solution feature list](https://www.online-banking.business.hsbc.com.hk/portalserver/hsbc/content/commercial/online/gbb/userguide/HSBC_CMB_Digital_Solution_feature%20list_EN.pdf), Aug 2026 edition, 3 pages, read in a browser on 27 Dec 2026. Group names and functions below are as printed. The list has no line for sweeping or pooling, host-to-host, webhooks or ERP connectors (the nearest is Manage Bank Feed): those belong to layer 2, HSBCnet. Entitlement set-up (users, authorisation matrix, limits) is almost all web only.
 
-| Feature group | HSBC features (BIB + Business Express) | Maps to |
+| Group (functions) | Key functions: both channels · web only · mobile only | Maps to |
 | --- | --- | --- |
-| Onboarding and servicing | In-app account opening with instant account number; online company-data update; service requests with a Request & Form Tracker | A1, A3 |
-| Account information | All accounts on one page; current and historical balances and transactions; e-statements | C1, C2 |
-| Domestic payments | In-house instant transfers; FPS by proxy (mobile, email, FPS ID) and QR; RTGS in HKD, USD, EUR, RMB; bill payment | D1, E2, D6\* |
-| Cross-border payments | Telegraphic transfers; payment tracker covering the last 60 days, end to end | D2 |
-| Bulk and payroll | Autopay payroll; e-Cheque issue (up to 200 per batch); saved payee cards | D3, D4 |
-| Collections | Direct debit authorisation; mobile cheque deposit | E3, E5\* |
-| FX | Real-time quotes; FX Order Watch (auto-execute at target rate); rate alerts | G1, G2 |
-| Deposits and investments | Time deposits; HK and US stock trading; employer pension (MPF) services | F2, F4\*, L5\* |
-| Trade and lending | Trade initiation and requests; loan application with in-app signatory approval via iAM Smart (Jan 2026); loan rollover | H1, H2, A4, I1 |
-| Cards | Commercial card limits; block a lost card | I2 |
-| Security and admin | Mobile Security Key; biometric logon; multi-user entitlements with dual control | B1, B2 |
-| Service | Secure message centre; live chat | L2, L4 |
+| My HSBC (6) | eStatement and eAdvice, Notification Centre · Inbox Messages, Online Application Status, Activity Log | C2, L4, B3 |
+| Offers & Insights (1) | Product Offers & Insights | L3 |
+| Accounts (6) | Account Balance Overview · Facilities Enquiry, Manage Bank Feed, Business Information Update | C1, J3, A3 |
+| Payments & Transfers (18) | Own and third-party transfers, autoPay, bill payments, Modify & Authorise Payment, Payment Tracker, Incoming Funds · FPS Addressing, Direct Debit Authorisation, cheque services · QR Code Payment, Mobile Cheque Deposit | D1–D4, E2, E3, D6\*, E5\* |
+| Foreign Exchange (2) | FX Order Watch, FX Rate Alert | G1, G2 |
+| Investment (9) | HK and US stock trading · Bonds/CDs, eIPO, Unit Trust, Time Deposit | F2, F4\* |
+| Loans & Cards (7) | Loan Application, Loan Rollover, Loan Drawdown, Card Application · Activate Card, Manage Debit and Credit Card | A4, I1, I2 |
+| MPF (1) | MPF Services | L5\* |
+| Trade Services (7) | Trade Transaction Tracker · Import DC issuance and amendment, Import Bill Settlement, pre- and post-shipment finance, Guarantee / Standby DC, Import Finance | H1, H2 |
+| Account & Servicing (5) | Business Internet Banking Registration · Online Account Opening, HSBC Identify | A1, B2 |
+| Services & Support (4) | Request & Form Tracker · e-Form Submission Centre, Request for / Download Bank Documents | A3, L3 |
+| Admin Tools (16) | Activate / Approve New User, Activate New Security Device · Create Secondary User, Set Up Authorisation Matrix, Change Daily Transaction Limit, Set Settlement Account | B1, B2 |
 
 \* Four HSBC features fall outside the 44-capability tree: bill and statutory payments (D6), cheque digitisation (E5), securities brokerage (F4) and employer services (L5). They are logged as extensions. None is a priority for SGB: it issues no cheques, runs no brokerage, and its clients are not HK or Singapore payroll employers.
 
@@ -196,8 +196,8 @@ The 7 benchmark banks cluster tightly at 2.0–2.7 in almost every domain; SGB s
 | UOB | 2.3 | 2.0 | 2.0 | 2.2 | 2.0 | 2.5 | 1.5 | 2.5 | 1.5 | 2.2 | 2.0 | 2.0 |
 | Maybank | 2.2 | 1.7 | 1.7 | 2.0 | 2.0 | 1.7 | 1.5 | 2.3 | 2.0 | 1.3 | 2.0 | 1.7 |
 | Best in class | 2.3 | 2.3 | 2.3 | 2.7 | 2.7 | 2.7 | 2.5 | 2.7 | 2.0 | 3.0 | 3.0 | 2.7 |
-| **SGB** | 0.5 | 1.0 | 0.5 | 1.2 | 0.8 | 1.0 | 1.0 | 0.0 | 0.0 | 1.0 | 1.8 | 0.7 |
-| **SGB gap** | −1.8 | −1.3 | −1.8 | −1.5 | −1.9 | −1.7 | −1.5 | −2.7 | −2.0 | −2.0 | −1.2 | −2.0 |
+| **SGB** | 0.3 | 1.0 | 0.7 | 1.2 | 0.8 | 1.0 | 1.0 | 0.0 | 0.0 | 1.0 | 1.8 | 0.8 |
+| **SGB gap** | −2.0 | −1.3 | −1.6 | −1.5 | −1.9 | −1.7 | −1.5 | −2.7 | −2.0 | −2.0 | −1.2 | −1.9 |
 
 
 Four readings drive the roadmap.
@@ -207,11 +207,11 @@ Four readings drive the roadmap.
 3. **The leaders differ by where they score 3, not by their average.** Citi leads APIs (J), payments (D) and liquidity (F). DBS leads digital assets (K), collections (E) and AI-led experience (L). HSBC leads trade (H). SGB should pick one or two of these frontier spots, not all.
 4. **Experience (L) is a cheap gap to close.** Leaders spread widely there (Standard Chartered 1.0, DBS 2.7), and no global bank has a client-facing AI treasury assistant at scale yet.
 
-Scores come from public evidence only. A "?" (not verifiable) is excluded from averages, so SGB's true position on controls, reporting and APIs may be better than shown.
+Scores come from public evidence only. A "?" (no public evidence either way) is excluded from averages. SGB's scores were updated on 27 Dec 2026 from its site, FAQ, terms and app listings: A3 is now 0; B1, B2, C2, J2 and L4 are now 1. Eight cells remain "?" (A2, D4, F1, F3, G2, I2, J3, J4). The heatmap image above predates this update; the table is current.
 
 ## SGB today: a digital-asset corridor bank, not yet a transaction bank
 
-SGB has built the frontier layer first and the base layer last. It leads on 2 of 44 capabilities (stablecoin rails and banking crypto exchanges) and shows no public evidence on 14, including all of trade finance and lending. Another 14 could not be verified from outside.
+SGB has built the frontier layer first and the base layer last. It leads on 2 of 44 capabilities (stablecoin rails and banking crypto exchanges) and shows no public evidence on 15, including all of trade finance and lending. A check of SGB's site, FAQ, terms and app listings (27 Dec 2026) filled six more cells; eight still show no public evidence either way.
 
 **Licence correction.** SGB is Singapore Gulf Bank B.S.C. (c), a conventional wholesale bank licensed by the Central Bank of Bahrain and based in Manama (SWIFT SGBDBHB2). "Singapore" refers to its founder, Whampoa Group. No MAS licence was found. SGB therefore has no direct access to FAST, PayNow or GIRO. This is the single biggest assumption to confirm, because it decides whether Singapore SME features are buildable at all.
 
@@ -219,12 +219,14 @@ SGB has built the frontier layer first and the base layer last. It leads on 2 of
 | --- | --- | --- |
 | Licence and owners | CBB wholesale licence (≈ Feb 2024); Whampoa Group and Mumtalakat (Bahrain sovereign fund) | [Mumtalakat](https://www.mumtalakat.bh/news-media/press-releases/mumtalakat-invests-alongside-whampoa-group-in-singapore-gulf-bank) |
 | Corporate launch | 4 Nov 2024, remote onboarding, fiat and digital assets in one account | [Bahrain EDB](https://www.bahrainedb.com/latest-news/singapore-gulf-bank-launches-corporate-banking-services-for-the-global-digital-economy) |
-| Scale (company-reported) | Deposits > USD 4bn and USD 12bn transaction value in 2025 | [Fortune, Jun 2026](https://fortune.com/2026/06/01/amy-lee-singapore-gulf-bank-crypto/) |
-| SGB Net volume | > USD 2bn a month (Feb 2026) to > USD 20bn a month (Oct 2026) | [CoinDesk, Oct 2026](https://www.coindesk.com/business/2026/10/05/kraken-operator-payward-and-singapore-gulf-bank-platform-for-24-7-institutional-crypto-settlement) |
+| Scale, 2025 | Deposits > USD 4bn and USD 12bn bank-wide transaction value in 2025 (Fortune names no source; date the deposits as 2025, not current) | [Fortune, Jun 2026](https://fortune.com/2026/06/01/amy-lee-singapore-gulf-bank-crypto/) |
+| SGB Net volume (company-reported, unaudited) | > USD 2bn a month (Feb 2026) to > USD 20bn a month (Oct 2026); monthly figures, not comparable with the annual USD 12bn | [Payward–SGB release, Oct 2026](https://www.sgb.com/insights/payward-and-singapore-gulf-bank-partner-to-bring-24-7-settlement-to-institutional-digital-asset-markets) · [CoinDesk, Oct 2026](https://www.coindesk.com/business/2026/10/05/kraken-operator-payward-and-singapore-gulf-bank-platform-for-24-7-institutional-crypto-settlement) |
 | Named digital-asset clients | Binance Bahrain, Payward (Kraken), Gate, Blockchain.com, Matrixport | Press releases, Sep 2025 to Dec 2026 |
 | Client mix | Roughly half of clients are non-crypto payment clients (CEO interview) | [Cryptonews](https://cryptonews.com/exclusives/singapore-gulf-bank-ceo-shawn-chan-on-asia-gcc-payments-digital-banking-and-the-rise-of-stablecoin-settlements/) |
 | Correspondents | BNY (Apr 2026), Standard Chartered (May 2026); BNY 24/7 USD book transfers (Oct 2026) | [SGB insights](https://www.sgb.com/insights/singapore-gulf-bank-broadens-24-7-usd-payment-options-with-bny) |
-| App | iOS 5.0 from 20 ratings (Singapore store); Android ≈ 5k+ downloads | App store listings |
+| App | iOS 5.0 from 20 ratings (Singapore store); Android ≈ 5k+ downloads; iOS 2.10.1 (17 Dec 2026) | App store listings |
+| Funding model | "SGB does not use customer deposits to fund lending"; deposits held in high-quality liquid assets (FAQ) | [SGB FAQ](https://www.sgb.com/faq) |
+| Published ratios | LCR 127% (Dec 2025), 153% (Mar 2026), 111.9% (Jun 2026), 179.8% (Sep 2026); basis (solo or consolidated) not stated | [SGB financial reports](https://www.sgb.com/forms-documents-financial-reports) |
 
 **Capability profile by domain** (0–3; "?" = not verifiable from outside):
 
@@ -234,12 +236,12 @@ SGB has built the frontier layer first and the base layer last. It leads on 2 of
 | D Payments | Mixed (D2 2, D5 2, D3 1, D1 0, D4 ?) | SWIFT via BNY and Standard Chartered; multi-currency plus stablecoin balances; no domestic real-time rail |
 | E Receivables | Mixed (E1 2, E4 1, E2 0, E3 0) | Real-time virtual accounts with collect- and pay-on-behalf (Feb 2026) |
 | G FX | Partial (G1 2, G2 ?, G3 0) | Conversion with visible spread; OTC desk backed by Blockchain.com liquidity (Dec 2026) |
-| A Onboarding | Basic (A1 1, A4 0, A2–A3 ?) | Remote onboarding; no instant or API-based KYB seen |
-| B Access and security | Unknown (B3 1, B1–B2 ?) | No public detail on entitlements or maker-checker |
-| C Reporting | Weak (C1 1, C3 0, C2 ?) | Real-time on-us balances implied; no statements, ERP or analytics evidence |
+| A Onboarding | Basic (A1 1, A3 0, A4 0, A2 ?) | Remote onboarding; no instant or API-based KYB seen. Contact-detail changes go through Customer Services with an ID copy and a video call (FAQ) |
+| B Access and security | Basic (B1 1, B2 1, B3 1) | Terms define an "Authorised User", but no maker, checker or approver roles; Face ID / Touch ID and multi-factor login, no soft token named |
+| C Reporting | Weak (C1 1, C2 1, C3 0) | Real-time on-us balances implied; PDF statements in the app, no MT940, camt or ERP formats |
 | F Liquidity | Weak (F2 1, F1 ?, F3 ?) | Fixed deposits; BNY fixed-income brokerage access |
-| J Connectivity | Basic (J1 1, J2–J4 ?) | "Cloud-based APIs" claimed; no public developer portal |
-| L Experience | Basic (L1 1, L3 1, L2 0, L4 ?) | Single app; no AI assistant |
+| J Connectivity | Basic (J1 1, J2 1, J3 ?, J4 ?) | "Cloud-based APIs and integrated solutions" claimed; SWIFT payments confirmed; no public developer portal, webhooks not mentioned |
+| L Experience | Basic (L1 1, L3 1, L4 1, L2 0) | Single app; notifications by app, email or SMS, no alert rules; no AI assistant |
 | H Trade | **Absent** (all 0) | No trade product found |
 | I Financing | **Absent** (I1 0, I3 0, I2 ?) | No lending product found; a card partner is mentioned (Rain), details unverified |
 
@@ -261,13 +263,13 @@ Score = 0.4 × value + 0.3 × fit + 0.3 × (6 − effort), each on 1–5. Segmen
 
 | # | Initiative | Closes | Segments | Value | Fit | Effort | Score | Gate or dependency | Wave |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Settlement accounts with client sub-ledgers for non-resident digital-asset and payment firms: sub-ledgers per end client, Travel Rule data, 24/7 reconciliation | K2, E1 | CEX | 5 | 5 | 2 | 4.7 | Eligibility gate: CBB GR-15.1.2 puts Bahrain payment firms' client money with a retail bank, and SGB is wholesale, so position as operating and settlement accounts until Compliance confirms (E4). The FCA's EES case shows the cost of weak safeguarding (E5) | Wave 1 (0–6m) |
+| 1 | Settlement accounts with client sub-ledgers for non-resident digital-asset and payment firms: sub-ledgers per end client, Travel Rule data, 24/7 reconciliation | K2, E1 | CEX | 5 | 5 | 2 | 4.7 | Eligibility gate: CBB GR-15.1.2 (payment firms) and CRA-4.5.4(a) (crypto-asset licensees) put client money with a retail bank, and SGB is wholesale, so position as operating and settlement accounts until Compliance explains the Rain case (E4). The FCA's EES case shows the cost of weak safeguarding (E5) | Wave 1 (0–6m) |
 | 2 | Corporate access controls: entitlements, maker-checker, soft token, mobile approvals, payee verification, fraud scoring | B1–B3, L1 | All | 5 | 3 | 2 | 4.1 | Regulatory gate (CBB cyber rules) | Wave 1 (0–6m) |
 | 3 | Digital KYB and multi-entity onboarding with self-service maintenance | A1–A3 | All | 5 | 4 | 3 | 4.1 | Feeds credit data for #7 | Wave 1 (0–6m) |
 | 4 | Developer portal, sandbox and webhooks | J1, J4 | CEX, Large | 4 | 5 | 3 | 4.0 | Needs #2 (API security model) | Wave 1 (0–6m) |
 | 5 | Real-time balances, ISO 20022 statements (camt.053 / MT940), alert centre | C1, C2, L4 | Mid, Large | 4 | 3 | 2 | 3.7 | Regulatory gate: Swift plans to end MT 940/950 coexistence at SR 2028 (Nov 2028); receipt of camt messages from Nov 2027 | Wave 1 (0–6m) |
 | 6 | Bulk and payroll upload, templates, scheduled payments, end-to-end payment tracking | D2–D4 | SME, Mid | 4 | 3 | 2 | 3.7 | None | Wave 1 (0–6m) |
-| 7 | Working-capital credit: receivables- and digital-asset-backed lines, digital credit application | A4, I1 | SME, Mid, CEX | 5 | 5 | 4 | 4.1 | Moved back: needs #3 data, a credit framework and capital. Framework checklist: BNM Credit Risk PD, HKMA CR-G-2, PRA ICAA 4.1 | Wave 2 (6–18m) |
+| 7 | Working-capital credit: receivables- and digital-asset-backed lines, digital credit application | A4, I1 | SME, Mid, CEX | 5 | 5 | 4 | 4.1 | Moved back: needs #3 data, a credit framework and capital. Framework checklist: BNM Credit Risk PD, HKMA CR-G-2, PRA ICAA 4.1. Funding shift: SGB says it does not use customer deposits to fund lending; undrawn lines carry a 40% conversion factor (CA-3.3.2) | Wave 2 (6–18m) |
 | 8 | FX upgrade: rate alerts, limit orders, forwards | G2, G3 | All | 4 | 4 | 3 | 3.7 | Builds on existing OTC desk | Wave 2 (6–18m) |
 | 9 | Collections automation: payment links, receivables matching, ERP posting | E2, E4 | SME, Mid | 4 | 4 | 3 | 3.7 | Needs #4 | Wave 2 (6–18m) |
 | 10 | Liquidity: multi-entity sweeping, deposit and money-market investment, intraday view | F1–F3 | Large, CEX | 3 | 4 | 3 | 3.3 | Needs #3 and #5. China pools stay onshore (SAFE, in force 14 Sep 2026): SGB can only serve the offshore leg | Wave 2 (6–18m) |
@@ -343,7 +345,7 @@ The roadmap runs in three waves with two stage gates. Wave 1 fixes what every co
 | Credit and trade | – | #7 Working-capital credit · #14 Trade-lite via partner | #16 SCF + embedded · #17 Shariah banking |
 
 **Gate 1 · month 6:** licence path for Singapore rails decided · access controls pass CBB cyber review · APIs live with 3+ digital-asset clients.
-**Gate 2 · month 18:** credit book live within loss appetite · non-crypto clients ≥ 50% of revenue · ERP connectivity live for 5+ corporates · *proposed:* share of deposits that are operational or from non-financial companies (threshold to be set; for Edward to approve).
+**Gate 2 · month 18:** credit book live within loss appetite · non-crypto clients ≥ 50% of revenue · ERP connectivity live for 5+ corporates · *proposed:* share of deposits that are operational or from non-financial companies (threshold to be set; for Edward to approve), read against SGB's published LCR, which ranged from 111.9% to 179.8% across Jun–Sep 2026, and a leverage test alongside it (floor to confirm with Finance).
 **External deadlines** (if the roadmap starts in Jan 2027): banks must be able to receive camt.052/053 from Nov 2027 (≈ month 11); Swift plans to end MT 940/950/942 coexistence at SR 2028, Nov 2028 (≈ month 23). Both are Swift plans for interbank messages, conditional on adoption.
 
 **What each wave moves, by segment.**
@@ -364,7 +366,7 @@ The roadmap runs in three waves with two stage gates. Wave 1 fixes what every co
 | Time to open a corporate account | Onboarding is the first experience and the top pipeline constraint | < 5 working days | < 24 hours for standard entities |
 | Share of payments initiated by API or file | Integration creates switching costs | 30% | 60% |
 | Active corporate users per client | Proves the platform is used across the treasury team, not by one person | 2 | 4 |
-| Non-crypto share of revenue | Smooths the stablecoin cycle (supply fell ≈ 9% from its May 2026 peak) | Baseline set | ≥ 50% |
+| Non-crypto share of revenue | Smooths the stablecoin cycle (supply fell ≈ 10% from its 17 May 2026 peak, per DefiLlama) | Baseline set | ≥ 50% |
 | Credit balances (USD) | Peers show profit comes from lending on top of payments | 0 | Set at Gate 2 |
 | Capability parity vs the benchmark | Measures the gap closed in the heatmap | 4 domains ≥ 2.0 | 11 of 12 domains ≥ 2.0 |
 
@@ -372,14 +374,14 @@ Build, buy or partner is decided per initiative. Trade-lite (#14), cards (#12) a
 
 ## Regulatory evidence check: 7 findings, CBB-checked (26–27 Dec 2026)
 
-Seven findings from a primary-source check bear on the roadmap. A second round on 27 Dec 2026 checked them against the CBB Rulebook. CBB matches Basel on trade weights (E2) and states the deposit outflow rates directly (E3). It also narrows #1: payment firms' client money must sit with a retail bank in Bahrain, and SGB is a wholesale bank (E4). The CBB rows were read by a fetch tool or from search text, not on the page itself, so they need a browser check before external use. This is a reading of public rules, not legal advice.
+Seven findings from a primary-source check bear on the roadmap. Two further rounds on 27 Dec 2026 checked them against the CBB Rulebook, and the CBB paragraphs were then read in a browser. CBB matches Basel on trade weights (E2) and states the deposit outflow rates directly (E3). It also narrows #1: the client money of both payment firms and crypto-asset licensees must sit with a retail bank in Bahrain, and SGB is a wholesale bank (E4). This is a reading of public rules, not legal advice.
 
 | # | Evidence | Source and date | What it says | What it means for SGB | Confidence |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Swift statement migration | [Swift CBPR+ Phase 2 roadmap v4](https://www.swift.com/sites/default/files/files/cbpr-phase-2-roadmap_detailed_v4-2.pdf), 16 Mar 2026, p. 9 | "End of coexistence planned for SR 2028" (Nov 2028) for MT 940/950 (→ camt.053) and MT 942 (→ camt.052). Banks must be able to receive the new messages from Nov 2027. Swift will not convert MT 9xx to camt | Keeps **#5** in wave 1: ISO 20022 statements must be live well before ≈ month 23 | Seen on page. A plan conditional on adoption; covers interbank messages only, so the link to corporate statements is a reading |
-| 2 | Trade credit conversion factors: CBB matches Basel | [CBB Rulebook CA-3.3](https://cbben.thomsonreuters.com/entiresection/111524) (Jan 2015 text; a 2023 amended text shows the same rates) · [Basel CRE20](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/20/inforce/2026-11-30/published/2026-11-30), in force 30 Nov 2026 | 20%: short-term self-liquidating trade LCs, for issuing and confirming banks (CA-3.3.10). 50%: performance bonds (CA-3.3.8). 100%: acceptances and standby LCs used as financial guarantees (CA-3.3.4). Basel CRE20 sets the same rates | **#14** trade-lite should start with import/export LCs and performance guarantees, and avoid acceptances and financial standbys early | Basel seen on page. CBB tool read; the Sep 2025 CA module PDF did not open. Recheck against the current CA module before external use |
-| 3 | Deposit outflow rates: deposit type matters as much as volume | [CBB Rulebook LM-11.3.8](https://cbben.thomsonreuters.com/entiresection/114765) · scope in [LM-11.1](https://cbben.thomsonreuters.com/entiresection/114734) (Aug 2018) | 25% for operational deposits, only with prior CBB approval; excess balances and correspondent deposits do not qualify. 40% for non-financial companies (20% if fully insured). 100% for other legal entities, including banks, securities firms, insurers and fiduciaries. LM-11.1 applies a daily 100% LCR minimum to all Bahraini conventional bank licensees | At a 100% LCR, ignoring inflows, USD 100 of financial-firm deposits needs USD 100 of liquid assets, against USD 25 for approved operational deposits. Supports the Gate 2 non-crypto target and a proposed deposit-mix measure | LM-11.3.8 tool read; LM-11.1 search text. Payment firms are not named: treating them as 100% is a reading, to confirm with Treasury. That LM-11 covers SGB is a reading (no wholesale exemption seen). HKMA Cap. 155Q gives the same rates |
-| 4 | Safeguarding rules in 3 markets point to locally licensed institutions | [CBUAE C 15/2021](https://rulebook.centralbank.ae/en/rulebook/retail-payment-services-and-card-schemes-regulation), Art. 14 · [BNM MSB policy](https://www.bnm.gov.my/media/shxfwgxz/grmo_msb_pd.pdf), 25.1 · [BNM merchant acquiring](https://www.bnm.gov.my/media/45jhunw1/pd_merchant_acquiring_services.pdf), 10.5–10.6 · [China non-bank payment regulations](https://www.gov.cn/zhengce/zhengceku/202312/content_6920725.htm), Art. 29 · Bahrain: [CBB GR-15.1.2](https://cbben.thomsonreuters.com/rulebook/gr-1512) | UAE: settlement over 24 hours needs escrow with a UAE-licensed bank, or insurance or a bank guarantee. Malaysia: MSB customer funds must reconcile at all times, trust account encouraged; acquirers keep merchant funds in a dedicated account with licensed banks, and a trust account, direct settlement or guarantee for SME merchants settled after 2 days. China: payment reserves at the PBoC or a qualifying commercial bank. Bahrain: PSP client money goes into "a client money account with a retail bank in Bahrain"; SGB is licensed as a conventional wholesale bank | Demand is visible; SGB's eligibility is not. Position **#1** as operating and settlement accounts with client sub-ledgers for non-resident payment and digital-asset firms until Compliance confirms otherwise. CBB LR-1.2.9 puts foreign-currency business with non-residents outside the onshore conditions | UAE, Malaysia and China rule texts seen on page (Dec 2026). "Locally licensed bank only" is a reading in the UAE and Malaysia. CBB GR-15.1.2 search text; a Feb 2026 draft PSP module keeps the retail-bank rule; LR-1.2.9 tool read from a possibly old version |
+| 2 | Trade credit conversion factors: CBB matches Basel | [CBB Rulebook CA module, Sep 2025 PDF](https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_1_CA_Part_2_FINAL.pdf), pp. 31–32 · [web text, Jan 2015](https://cbben.thomsonreuters.com/entiresection/111782) · [Basel CRE20](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/20/inforce/2026-11-30/published/2026-11-30) | 20%: short-term self-liquidating trade LCs, "applied to both issuing and confirming banks" (CA-3.3.10). 50%: performance bonds, bid bonds, warranties, related standbys (CA-3.3.8). 100%: financial standbys, acceptances (CA-3.3.4). Unchanged between the 2015 and 2025 texts. The 2025 text changes commitments: 40% at any maturity (was 20% / 50%), and 10% for unconditionally cancellable ones (was 0%; to 31 Dec 2031) | **#14** trade-lite should start with import/export LCs and performance guarantees, and avoid acceptances and financial standbys early. **#7**: model undrawn working-capital lines at 40% | Seen on page (both texts). Which text binds today is open: no effective date for the Sep 2025 version was found |
+| 3 | Deposit outflow rates: deposit type matters as much as volume | [CBB Rulebook LM-11.3.8](https://cbben.thomsonreuters.com/entiresection/114765) · scope in [LM-11.1](https://cbben.thomsonreuters.com/entiresection/114734) (Aug 2018) | 25% for operational deposits, only with prior CBB approval and only if the client depends on the bank for the next 30 days with no back-up arrangement, under a binding agreement with 30 days' notice; excess balances, correspondent and prime brokerage deposits excluded. 40% for non-financial corporates (20% if fully insured). 100% for other legal entities, "including banks, securities firms, insurance companies, etc.", and fiduciaries. LM-11.1: daily LCR of "not less than 100 percent" for all Bahraini conventional bank licensees; no wholesale exemption found | Model exchange and payment-firm balances at 100% by default: USD 100 of them needs USD 100 of liquid assets, against USD 25 for approved operational deposits. An exchange that also banks elsewhere for the same flow may fail the back-up test. Supports the Gate 2 non-crypto target and the proposed deposit-mix measure | Seen on page. Payment firms and crypto licensees are not named in LM-11.3: placing them at 100% is a reading. HKMA Cap. 155Q gives the same rates |
+| 4 | Safeguarding rules in 3 markets point to locally licensed institutions | [CBUAE C 15/2021](https://rulebook.centralbank.ae/en/rulebook/retail-payment-services-and-card-schemes-regulation), Art. 14 · [BNM MSB policy](https://www.bnm.gov.my/media/shxfwgxz/grmo_msb_pd.pdf), 25.1 · [BNM merchant acquiring](https://www.bnm.gov.my/media/45jhunw1/pd_merchant_acquiring_services.pdf), 10.5–10.6 · [China non-bank payment regulations](https://www.gov.cn/zhengce/zhengceku/202312/content_6920725.htm), Art. 29 · Bahrain: [CBB GR-15.1.2](https://cbben.thomsonreuters.com/rulebook/gr-1512) (PSPs) and [CRA-4.5](https://cbben.thomsonreuters.com/entiresection/605473) (crypto-asset licensees) | UAE: settlement over 24 hours needs escrow with a bank licensed under the Central Bank Law, or insurance or a bank guarantee. Malaysia: MSB customer funds reconcile at all times, trust account encouraged; acquirers keep merchant funds in a dedicated account with licensed banks. China: payment reserves at the PBoC or a qualifying commercial bank. Bahrain: PSPs hold client money in "a client money account with a retail bank in Bahrain" (GR-15.1.2, Apr 2023); crypto-asset licensees need client bank accounts with "a retail bank licensed in the Kingdom of Bahrain" (CRA-4.5.4(a), amended Apr 2023), with no exemption in CRA-4.5. SGB is a conventional wholesale bank | Both of SGB's main client types face the retail-bank condition, yet SGB's 4 Oct 2026 release offers [client money accounts to Rain](https://www.sgb.com/insights/singapore-gulf-bank-provides-banking-services-to-support-rains-regional-growth), a CBB-licensed exchange. Possible reasons (none verified): a CBB approval, an account held alongside a retail one, or a Rain entity outside Bahrain (Rain also holds an ADGM licence). Position **#1** as settlement accounts for non-resident firms until Compliance explains the Rain case. Bahrain-resident clients must also open with BD 7m or more (LR-1.2.13–14) | Bahrain rules and the Rain release seen on page. "Locally licensed bank only" is a reading in the UAE and Malaysia. The PSP module (Feb 2026 draft) and client-money consultation (Nov 2025) are still listed as "Closed", not "Finalized"; the draft keeps the retail-bank rule |
 | 5 | Safeguarding failure case | [FCA press release, Euro Exchange Securities UK](https://www.fca.org.uk/news/press-releases/court-orders-appointment-special-administrators-euro-exchange-securities-uk-limited), 2026 | The FCA stopped the firm's payment and e-money services on 2 Jun 2026; the High Court then appointed special administrators. Cited weaknesses in financial-crime controls and safeguarding | Risk case for **#1**: client-level sub-ledgers and 24/7 reconciliation are core, not optional | Partly found. The amount of client money is not stated |
 | 6 | Asia pooling caps: China and Malaysia | [SAFE notice](https://www.safe.gov.cn/big5/big5/www.safe.gov.cn/safe/2026/0814/27781.html), 13 Aug 2026, in force 14 Sep 2026 · [BNM FEP Notice 3](https://www.bnm.gov.my/documents/20124/60360/Consolidated+Foreign+Exchange+Policy+Notices_Oct+2025.pdf), Part B, in operation 1 Oct 2025 | China: entry at domestic members' cross-border flows ≥ RMB 700m, or domestic revenue ≥ RMB 1bn and offshore ≥ RMB 200m (halved in free trade zones); at least 3 members. Borrowing quota ≈ 3.5× pooled equity; lending ≈ 0.6×. Financial institutions excluded. Malaysia: RM50m a year for resident entities with domestic ringgit borrowing, counted across resident parent-subsidiary companies; no limit without ringgit borrowing | **#10**: for China- and Malaysia-linked groups SGB serves the offshore leg only; the onshore pool or conversion sits with a local bank | Seen on page. China multipliers by arithmetic. Applying the Malaysia limit to cash sweeps is a reading: the notice does not name sweeps |
 | 7 | Credit-granting standards | [BNM Credit Risk PD](https://www.bnm.gov.my/media/sqvihrp4/pd_credit-risk_dec2024.pdf) (5 Dec 2024) · [HKMA CR-G-2](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20010119-1-EN/CR-G-2.pdf) (current) · [PRA ICAA 4.1](https://www.prarulebook.co.uk/pra-rules/internal-capital-adequacy-assessment/01-01-2027) | Verify purpose and repayment capacity; collateral cannot replace it (BNM 9.3, 9.9). CRO gives an independent view in approvals (BNM 10.4). Relationship managers hold little or no approval authority (HKMA 2.1.5). Reviews at least annually (HKMA 3.2.1). "Sound and well-defined criteria" (PRA 4.1) | Checklist for the **#7** credit framework, a Gate 2 precondition | Mostly seen on page; some clauses tool read. Peer practice, not CBB rules |
@@ -390,7 +392,7 @@ The biggest risk is not a missing feature. It is that SGB's revenue and its corr
 
 | Risk | Why it matters | Mitigation in the roadmap |
 | --- | --- | --- |
-| Concentration in digital-asset clients | Stablecoin supply fell ≈ 9% from its May 2026 peak; named clients are all exchanges or crypto firms | Gate 2 target: non-crypto clients ≥ 50% of revenue; credit and trade in wave 2 |
+| Concentration in digital-asset clients | Stablecoin supply fell ≈ 10% from its 17 May 2026 peak, per DefiLlama; named clients are all exchanges or crypto firms | Gate 2 target: non-crypto clients ≥ 50% of revenue; credit and trade in wave 2 |
 | Correspondent dependence | USD access runs through BNY and Standard Chartered; banks still restrict crypto-linked flows | Add a third USD and an EUR correspondent in wave 1; join shared tokenised-deposit networks in wave 3 |
 | Licence perimeter | A Bahrain wholesale licence gives no access to FAST, PayNow or GIRO, and MAS is not issuing new digital bank licences | Decide the partner-bank or Singapore-entity path by Gate 1; keep #18 partner-first |
 | Credit inexperience and capital | SGB has no lending book; a USD 50m raise reported in Nov 2024 has no public close | Start with secured lines (receivables, digital assets); size the book at Gate 2 |
@@ -403,16 +405,17 @@ The biggest risk is not a missing feature. It is that SGB's revenue and its corr
 **Open questions for SGB to answer before the roadmap is locked.**
 
 - [ ] Confirm the licence perimeter: CBB only, or a Singapore entity or partner bank planned?
-- [ ] Fill the 14 capability cells marked "?" from internal product documentation (entitlements, statements, ERP, webhooks, sweeps).
+- [ ] Fill the 8 capability cells still marked "?" (A2, D4, F1, F3, G2, I2, J3, J4) from internal product documentation and app screens.
 - [ ] Share the revenue split by client type and segment, to set the Gate 2 baseline.
 - [ ] Name the core banking and API platform, to re-estimate effort for #2, #4 and #5.
-- [ ] Confirm whether SGB, as a wholesale bank, can join Bahrain's Fawri+ instant payments.
-- [ ] Upload the HSBC feature list PDF, so the end-state mapping can be checked line by line.
+- [ ] Fawri+: public pages describe retail banks only and SGB is not listed (27 Dec 2026). Test indirect access through a sponsoring direct participant.
+- [x] HSBC feature list PDF read in a browser (Aug 2026 edition, 82 functions); end-state mapping updated.
 - [ ] Re-score value, fit and effort for all 18 initiatives with product, risk and finance leads.
-- [x] Check CBB treatment of trade conversion factors and deposit outflow rates (E2, E3): done 27 Dec 2026 by tool read; browser check of CA-3.3, LM-11.3.8 and LM-11.1 still needed.
-- [ ] **Compliance:** does SGB have a CBB exemption or a separate retail approval to hold payment firms' client money? Does any payment firm hold client money at SGB today, and on what basis? Do crypto-asset licensees follow a different client-money rule?
-- [ ] **Treasury:** does SGB have CBB approval for operational deposit treatment? If not, what outflow rate applies to payment firms' deposits?
-- [ ] Check whether the CBB's client-money and Payment Service Requirements consultations (Feb 2026 draft) are final.
+- [x] Check CBB treatment of trade conversion factors and deposit outflow rates (E2, E3): seen on page, 27 Dec 2026.
+- [ ] **Compliance:** on what basis does SGB hold client money for Rain, given CRA-4.5.4(a)? Does that basis extend to other CBB crypto-asset licensees and to payment firms (GR-15.1.2)?
+- [ ] **Treasury:** has CBB approved operational-deposit treatment for any exchange or payment-firm balance? Do Mumtalakat deposits qualify for the 40% bucket under LM-11.3.8 footnote 7?
+- [ ] **Treasury / Finance:** are SGB's published ratios solo or consolidated, and what leverage floor applies? Is the Sep 2025 CA text in force for SGB, and from when?
+- [ ] Watch the CBB's client-money (closed Nov 2025) and Payment Service Requirements (closed Mar 2026) consultations: both still "Closed", not "Finalized", on 27 Dec 2026.
 
 ## Sources
 
@@ -434,7 +437,7 @@ All sources are public and were consulted through 15 Dec 2026. Most pages could 
 
 **Regulatory evidence (checked 26 Dec 2026):** [Swift CBPR+ roadmap v4](https://www.swift.com/sites/default/files/files/cbpr-phase-2-roadmap_detailed_v4-2.pdf) · [Basel CRE20](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/20/inforce/2026-11-30/published/2026-11-30) · [HKMA LCR code, Cap. 155Q](https://www.hkma.gov.hk/media/eng/regulatory-resources/code-of-practice/GN7292_egn202428497292.pdf) · [CBUAE retail payments regulation](https://rulebook.centralbank.ae/en/rulebook/retail-payment-services-and-card-schemes-regulation) · [FCA, Euro Exchange Securities UK](https://www.fca.org.uk/news/press-releases/court-orders-appointment-special-administrators-euro-exchange-securities-uk-limited) · [SAFE cash pooling notice](https://www.safe.gov.cn/big5/big5/www.safe.gov.cn/safe/2026/0814/27781.html) · [BNM Credit Risk PD](https://www.bnm.gov.my/media/sqvihrp4/pd_credit-risk_dec2024.pdf) · [HKMA CR-G-2](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20010119-1-EN/CR-G-2.pdf) · [PRA ICAA](https://www.prarulebook.co.uk/pra-rules/internal-capital-adequacy-assessment/01-01-2027)
 
-**CBB check (27 Dec 2026):** [GR-15.1.2 client money](https://cbben.thomsonreuters.com/rulebook/gr-1512) · [Draft PSP module, Feb 2026](https://www.cbb.gov.bh/wp-content/uploads/2026/02/Volume-5_PSP-Module_5-Feb-26.pdf) · [SGB licence (site footer)](https://www.sgb.com/) · [LR-1.2 wholesale bank conditions](https://cbben.thomsonreuters.com/entiresection/101667) · [CA-3.3 conversion factors](https://cbben.thomsonreuters.com/entiresection/111524) · [LM-11.3.8 outflow rates](https://cbben.thomsonreuters.com/entiresection/114765) · [LM-11.1 LCR scope](https://cbben.thomsonreuters.com/entiresection/114734) · [CBUAE C 15/2021, Art. 14](https://cbuae.thomsonreuters.com/node/1601) · [BNM FEP notices](https://www.bnm.gov.my/documents/20124/60360/Consolidated+Foreign+Exchange+Policy+Notices_Oct+2025.pdf) · [BNM MSB policy](https://www.bnm.gov.my/media/shxfwgxz/grmo_msb_pd.pdf) · [BNM merchant acquiring](https://www.bnm.gov.my/media/45jhunw1/pd_merchant_acquiring_services.pdf) · [China non-bank payment regulations](https://www.gov.cn/zhengce/zhengceku/202312/content_6920725.htm)
+**CBB check and source re-checks (27 Dec 2026):** [GR-15.1.2 client money](https://cbben.thomsonreuters.com/rulebook/gr-1512) · [Draft PSP module, Feb 2026](https://www.cbb.gov.bh/wp-content/uploads/2026/02/Volume-5_PSP-Module_5-Feb-26.pdf) · [SGB licence (site footer)](https://www.sgb.com/) · [LR-1.2 wholesale bank conditions (current)](https://cbben.thomsonreuters.com/entiresection/104222) · [CRA-4.5 client money](https://cbben.thomsonreuters.com/entiresection/605473) · [Rain release](https://www.sgb.com/insights/singapore-gulf-bank-provides-banking-services-to-support-rains-regional-growth) · [CBB consultations](https://www.cbb.gov.bh/consultations/) · [SGB financial reports](https://www.sgb.com/forms-documents-financial-reports) · [DefiLlama stablecoins](https://defillama.com/stablecoins) · [Wio FY2025 release](https://www.zawya.com/en/press-release/companies-news/wio-bank-pjsc-reports-aed-61bln-assets-and-record-revenue-of-aed-124bln-in-fy2025-ce5p4dg3) · [CBB payment settlement (Fawri+)](https://cbb.gov.bh/payment-settlement) · [World Bank Fawri+ case study](https://fastpayments.worldbank.org/sites/default/files/2021-10/World_Bank_FPS_Bahrain_Fawri+_Case_Study.pdf) · [CA-3.3 conversion factors, Sep 2025 PDF](https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_1_CA_Part_2_FINAL.pdf) · [LM-11.3.8 outflow rates](https://cbben.thomsonreuters.com/entiresection/114765) · [LM-11.1 LCR scope](https://cbben.thomsonreuters.com/entiresection/114734) · [CBUAE C 15/2021, Art. 14](https://cbuae.thomsonreuters.com/node/1601) · [BNM FEP notices](https://www.bnm.gov.my/documents/20124/60360/Consolidated+Foreign+Exchange+Policy+Notices_Oct+2025.pdf) · [BNM MSB policy](https://www.bnm.gov.my/media/shxfwgxz/grmo_msb_pd.pdf) · [BNM merchant acquiring](https://www.bnm.gov.my/media/45jhunw1/pd_merchant_acquiring_services.pdf) · [China non-bank payment regulations](https://www.gov.cn/zhengce/zhengceku/202312/content_6920725.htm)
 
 **Peers and market:** [Singapore digital bank results FY2025](https://fintechnews.sg/136072/digital-banking-news-singapore/singapore-digital-bank-profit-fy2025/) · [Green Link Digital Bank profit](https://fintechnews.sg/133935/digital-banking-news-singapore/green-link-digital-bank-profit/) · [Wio Bank FY2025](https://mena.entrepreneur.com/business-news/wio-bank-reports-aed-1-24-billion-revenue-up-55-in-2025) · [McKinsey transaction banking](https://www.mckinsey.com/industries/financial-services/our-insights/charting-a-path-to-increasing-transaction-banking-value-by-50-percent) · [BCG Global Payments 2026](https://www.bcg.com/publications/2026/global-payments-market-outlook-2030) · [McKinsey stablecoin payments](https://www.mckinsey.com/industries/financial-services/our-insights/stablecoins-in-payments-what-the-raw-transaction-numbers-miss) · [AIMA debanking survey](https://www.aima.org/compass/insights/digital-assets/the-debanking-dilemma.html) · [CBB stablecoin module](https://www.cbb.gov.bh/?p=93931) · [CBB open banking](https://www.cbb.gov.bh/media-center/cbb-launches-the-bahrain-open-banking-framework/) · [SWIFT ISO 20022 switch](https://www.swift.com/standards/iso-20022)
 
@@ -446,13 +449,13 @@ Scores 0–3 per the rubric in Scope and method; "?" = not verifiable from publi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |
 | A2 | ? | ? | 2 | ? | 2 | 3 | 2 | ? |
-| A3 | 2 | ? | 2 | ? | ? | ? | 2 | ? |
+| A3 | 2 | ? | 2 | ? | ? | ? | 2 | 0 |
 | A4 | 2 | ? | 2 | ? | 3 | 2 | 3 | 0 |
-| B1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | ? |
-| B2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | ? |
+| B1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |
+| B2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |
 | B3 | 2 | 3 | 3 | ? | ? | ? | 1 | 1 |
 | C1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |
-| C2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | ? |
+| C2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 |
 | C3 | 2 | 3 | ? | ? | 3 | 2 | 1 | 0 |
 | D1 | 2 | 2 | 3 | 2 | 3 | 2 | 2 | 0 |
 | D2 | 3 | 3 | 3 | 2 | 3 | 3 | 2 | 2 |
@@ -477,7 +480,7 @@ Scores 0–3 per the rubric in Scope and method; "?" = not verifiable from publi
 | I2 | 2 | ? | ? | ? | ? | ? | ? | ? |
 | I3 | ? | ? | ? | ? | 1 | 1 | 1 | 0 |
 | J1 | 3 | 3 | 3 | 2 | 3 | 2 | 1 | 1 |
-| J2 | 2 | 2 | 3 | 2 | 3 | 2 | 2 | ? |
+| J2 | 2 | 2 | 3 | 2 | 3 | 2 | 2 | 1 |
 | J3 | 2 | ? | ? | ? | 2 | 3 | 1 | ? |
 | J4 | ? | ? | ? | ? | 2 | 2 | ? | ? |
 | K1 | 3 | 3 | 3 | 2 | 3 | 2 | 2 | 3 |
@@ -487,4 +490,4 @@ Scores 0–3 per the rubric in Scope and method; "?" = not verifiable from publi
 | L1 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 1 |
 | L2 | 2 | ? | 1 | 1 | 3 | 1 | 1 | 0 |
 | L3 | 2 | 2 | 2 | ? | 3 | 3 | 2 | 1 |
-| L4 | 2 | ? | ? | ? | ? | ? | ? | ? |
+| L4 | 2 | ? | ? | ? | ? | ? | ? | 1 |
