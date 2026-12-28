@@ -88,7 +88,7 @@ Updated 28 Dec 2026 after stage 1 and the checker pass. A changed verdict is wri
 | --- | --- | --- | --- | --- | --- | --- |
 | A-1 | A | Clients today share logins or change users through bank ops | Ops lane; client interviews | Ops shows self-service already exists | ops | open |
 | A-2 | A | The segment grid above holds | Lanes report per segment | A segment shows no need | all | open |
-| A-3 | A | Bank staff access is out of scope; staff actions on client rights are logged here | Edward confirms; CBB check | CBB requires one system | regulatory | open |
+| A-3 | A | Bank staff identity management is out of scope; staff actions on client rights are in SC-1, with a second person and a log (changed at the stage 2 merge, compliance seat) | Edward confirms; CBB check | CBB requires one system | regulatory | changed 28 Dec 2026 |
 | Q-1 | Q | Which file or format will the team present from to ExCo (deck, doc)? | Ask Edward | – | – | answered: doc (28 Dec 2026) |
 | Q-2 | Q | Who in Tech can walk us through today's authorisation matrix and workflow engine? | Ask Edward | – | internal | open |
 | Q-3 | Q | Which CBB modules bind client authentication and audit trail (cyber, operational risk, outsourcing)? | Read on the page | – | regulatory | open |

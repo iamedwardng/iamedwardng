@@ -4,7 +4,7 @@ Scope: S7 end to end · stops at deliverables/delivery-plan.md · gates 0, 2, 4,
 
 - [x] 0 Frame: `brief.md` (27 Dec 2026). **Gate 0 ✅ approved 28 Dec 2026: option 1**
 - [x] 1 Research: 5 lanes + checker done; `research/brief.md` written (28 Dec 2026)
-- [ ] 2 So-what ✅
+- [x] 2 So-what: drafted, council of 4 seats (CEO, finance, compliance, red team; all revise, no 🔴), merged 28 Dec 2026. **Gate 2 ✅ pending**
 - [ ] 3 Compliance gate
 - [ ] 4 PRD ✅
 - [ ] 5 Doc outline ✅ (ExCo reads a doc, per Edward)
@@ -21,5 +21,5 @@ Scope: S7 end to end · stops at deliverables/delivery-plan.md · gates 0, 2, 4,
 | finance-fpa | 1 | economics | finance/economics-lane.md | done | facts from search extracts (fetch blocked); re-read pages before gate 2 |
 | ops-lead | 1 | ops | ops/ops-lane.md | done | Maybank not checked; HSBC/Citi points medium confidence (search summaries) |
 
-Next: stage 2 so-what (consultant draft, business case sized to the decision, council). cr7 paste-me can run in parallel.
-Waiting on Edward: forward deliverables/data-request.md to Tech and Ops (D-1 to D-4); A-3 (bank staff access out of scope) still assumed.
+Next: Gate 2 verdict from Edward; then stage 3 compliance gate (needs cr7 CBB text).
+Waiting on Edward: forward deliverables/data-request.md to Tech and Ops (D-1 to D-4); Gate 2: verdict, attack line, tranche 0 bounds, CEO cost ceiling and demand thresholds.
