@@ -2,17 +2,24 @@ Scope: S7 end to end · stops at deliverables/delivery-plan.md · gates 0, 2, 4,
 
 # Progress: entitlements-platform
 
-- [x] 0 Frame: `brief.md` drafted (27 Dec 2026). **Gate 0 ✅ pending**
-- [ ] 1 Research: 5 lanes + checker (waits on gate 0)
+- [x] 0 Frame: `brief.md` (27 Dec 2026). **Gate 0 ✅ approved 28 Dec 2026: option 1**
+- [x] 1 Research: 5 lanes + checker done; `research/brief.md` written (28 Dec 2026)
 - [ ] 2 So-what ✅
 - [ ] 3 Compliance gate
 - [ ] 4 PRD ✅
-- [ ] 5 Deck outline ✅
+- [ ] 5 Doc outline ✅ (ExCo reads a doc, per Edward)
 - [ ] 6 Delivery plan
 
 | Agent | Stage | Lane | Output | State | Left |
 | --- | --- | --- | --- | --- | --- |
 | orchestrator (frame drafted in thread) | 0 | – | brief.md | done | Edward's gate 0 |
 
-Next: on gate 0 approval, start the 5 research lanes in parallel.
-Waiting on Edward: approach option (1/2/3), Q-1, Q-2, A-3.
+| market-researcher | 1 | competitors | research/competitors.md | done | HSBC, SC, Maybank rows mostly snippets; 4 API portals blocked |
+| checker | 1 | cross-lane | reviews/checker.md | done | P0: CBB text unread; 10 blocked pages listed |
+| market-researcher | 1 | regulatory | research/regulatory.md | partial | CBB rule text not read on page (403); all CBB rows snippet only; needs paste-me or Compliance text |
+| customer-researcher | 1 | voc | research/voc.md | done | low n; AFP and Google Play blocked; nothing for exchanges |
+| finance-fpa | 1 | economics | finance/economics-lane.md | done | facts from search extracts (fetch blocked); re-read pages before gate 2 |
+| ops-lead | 1 | ops | ops/ops-lane.md | done | Maybank not checked; HSBC/Citi points medium confidence (search summaries) |
+
+Next: stage 2 so-what (consultant draft, business case sized to the decision, council). cr7 paste-me can run in parallel.
+Waiting on Edward: forward deliverables/data-request.md to Tech and Ops (D-1 to D-4); A-3 (bank staff access out of scope) still assumed.

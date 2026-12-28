@@ -2,8 +2,8 @@
 
 | ID | Question | For | Status |
 | --- | --- | --- | --- |
-| Q-1 | Which file or format will the team present from to ExCo? | Edward | open |
-| Q-2 | Who in Tech can walk through today's authorisation matrix and workflow engine? | Edward | open |
+| Q-1 | Which file or format will the team present from to ExCo? | Edward | answered: doc |
+| Q-2 | Who in Tech can walk through today's authorisation matrix and workflow engine? | Edward | open: no name given; data request drafted for Edward to forward |
 | Q-3 | Which CBB modules bind client authentication and audit trail? | regulatory lane | open |
 | D-1 | Clients with more than 1 user, by segment | Internal data | needed |
 | D-2 | User and rights change requests a month, and hours per request | Ops | needed |

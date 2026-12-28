@@ -1,6 +1,6 @@
 STATUS: draft · ready-for-Edward
 Topic: banking
-Stage 0 · Gate 0 ✅ pending · **outside-in only**, plus one internal meeting note held outside this public repo
+Stage 0 · Gate 0 ✅ approved 28 Dec 2026 (option 1, Standard run) · **outside-in only**, plus one internal meeting note held outside this public repo
 
 # Frame: corporate authorisation and entitlements platform
 
@@ -65,20 +65,22 @@ Every cell is `[ASSUMPTION]` until research. The split follows the report's segm
 
 ## 4a. Verdict table
 
+Updated 28 Dec 2026 after stage 1 and the checker pass. A changed verdict is written old → new.
+
 | ID | Statement | Test and pass mark | Verdict | Evidence (confidence) | So what | Supports |
 | --- | --- | --- | --- | --- | --- | --- |
-| H-1 | Clients expect an approval matrix | Count benchmarks with amount-banded multi-level approval; pass ≥ 4 of 7 (our choice: majority of the market the client compares us with). Behaviour: share of top clients by volume with more than 1 user, `[DATA NEEDED]` | Not yet known | All 7 benchmarks score B1 = 2, SGB scores 1 (report appendix; M). HSBC lists 16 admin tools incl. "Set Up Authorisation Matrix" (HSBC list, Aug 2026; H) | Likely table stakes, not a differentiator | REC pending |
-| H-2 | API users need the same rights | Read API docs of 7 benchmarks; pass ≥ 3 of 7 | Not yet known | – | Decides whether #4 waits for #2 | |
-| H-3 | CBB requires controls we lack | Map CBB rule text to gaps; pass = at least one binding rule with an unmet control | Not yet known | Report names CBB cyber and operational-risk rules as the wave 1 bar (report, risk 1; L, not yet read on the page) | Sets a date, or not | |
-| H-4 | Standalone service beats per-channel | Count channels that need the rules by month 18; pass ≥ 3 (our choice: below 3, copying rules costs less than a new service) | Not yet known | Roadmap: #4 and #11 depend on #2 (report; M). Internal context held outside this repo | Answers Edward's question | |
-| H-5 | Roles plus attributes, not plain RBAC | Classify benchmark admin rules; pass ≥ 50% need an attribute (our choice: above half, plain roles multiply into one role per combination) | Not yet known | HSBC admin tools include "Change Daily Transaction Limit", an amount rule per user (H for this item; the rest not yet classified) | Sets the data model | |
-| H-6 | Client and staff access stay separate | CBB text and benchmark practice; pass = no rule forces one system | Not yet known | – | Keeps scope tight | |
-| H-7 | A reusable matrix exists today | Tech walk-through; pass = matrix callable by API | Not yet known (capped) | Internal context held outside this repo; reuse not checked | Could halve the build | |
-| H-8 | Buy engine + build screens wins | Vendor scorecard + tech estimate; pass = sooner and cheaper over 3 years | Not yet known (capped) | – | Build vs buy | |
-| H-9 | Value is mostly unlock value | Dependents' value vs platform cost; pass = break-even met | Not yet known | Report: "if #2 or #4 slip, collections, ERP connectivity and tokenised money all slip" (report; M) | Why fund it first | |
-| H-10 | Self-service cuts ops work | Count user-change requests a month | Not yet known (capped) | – | Ops line in the case | |
+| H-1 | Clients expect an approval matrix | ≥ 4 of 7 benchmarks with amount-banded multi-level approval (our choice: majority). Behaviour: share of top clients with more than 1 user, D-1 | Not yet known (benchmark side holds provisionally at 4 of 7) | Citi, UOB read on page; DBS, HSBC search extracts; JPM no amount condition (competitors, checker; M). JPM 2020: "94% say entitlements are a major pain point", base not published (voc; L) | Table stakes if DBS and HSBC hold on page (cr7) | |
+| H-2 | API users carry the same rights model | ≥ 3 of 7 benchmarks | Not yet known, leaning fail as worded | 2 of 7 put machine payments under people's approval (JPM host-to-host; HSBC, optional); 0 of 7 scope API keys to approve; 4 portals unread (competitors, checker; M) | Different shape: machines initiate, people approve under one matrix. #4 calls #2 | |
+| H-3 | CBB requires controls we lack | ≥ 1 binding rule with an unmet control | Not yet known | OM-3.2.1 / 3.2.4 customer authentication, snippet only; no client dual-control rule found (regulatory, checker; L) | Until read: no "CBB requires" line. Case leads with client value | |
+| H-4 | Standalone service beats per-channel | ≥ 3 consumers by month 18 | Holds (M) | Web, mobile approval, #4, #11 need the same rules; #9, #13, #15 depend on #4 (report via economics; M) | Answers Edward: standalone | |
+| H-5 | Roles plus attributes, not plain RBAC | ≥ 50% of admin rule types need an attribute | Holds, on design logic (M) | 13 of 23 (57%); other cuts 44–57%; every money rule needs an attribute (competitors, checker; M) | Answers Edward: not plain RBAC | |
+| H-6 | Client and staff access stay separate | No rule forces one system | Not yet known, leaning holds | Nothing seen requires one; MAS splits them (regulatory; L) | Keep scope tight | |
+| H-7 | A reusable matrix exists today | Matrix callable by API | Not yet known (capped) | Internal context held outside this repo; reuse not checked | D-3 | |
+| H-8 | Buy engine + build screens wins | Sooner and cheaper over 3 years | Not yet known (capped) | No engine does maker-checker; banking platforms do; all self-hostable (economics; M) | Approval matrix is our build in every option | |
+| H-9 | Value is mostly unlock value | Dependents' value > platform cost | Not yet known | Dependencies confirmed; no money values (economics; M) | Price the dependents before gate 2 | |
+| H-10 | Self-service cuts ops work | User-change volume counted | Not yet known (capped) | Work moves to the client; bank keeps mandates and admin set-up; new admin and lockout work; 24/7 need for exchanges (ops; M) | Ops case is speed and cover, not headcount | |
 
-**Early read on Edward's question (not a verdict):** probably yes to a standalone service (H-4), but probably *not* plain RBAC (H-5). Corporate rights are role × account × amount × channel, and approvals are by amount band. The likely shape is roles plus attribute rules, with the approval matrix as its own part. Research will test both.
+**Edward's question, after stage 1:** H-4 and H-5 hold (M). Earlier read, kept for the record: probably yes to a standalone service (H-4), but probably *not* plain RBAC (H-5). Corporate rights are role × account × amount × channel, and approvals are by amount band. The likely shape is roles plus attribute rules, with the approval matrix as its own part. Research will test both.
 
 ## 5. A/Q/D register
 
@@ -87,7 +89,7 @@ Every cell is `[ASSUMPTION]` until research. The split follows the report's segm
 | A-1 | A | Clients today share logins or change users through bank ops | Ops lane; client interviews | Ops shows self-service already exists | ops | open |
 | A-2 | A | The segment grid above holds | Lanes report per segment | A segment shows no need | all | open |
 | A-3 | A | Bank staff access is out of scope; staff actions on client rights are logged here | Edward confirms; CBB check | CBB requires one system | regulatory | open |
-| Q-1 | Q | Which file or format will the team present from to ExCo (deck, doc)? | Ask Edward | – | – | open |
+| Q-1 | Q | Which file or format will the team present from to ExCo (deck, doc)? | Ask Edward | – | – | answered: doc (28 Dec 2026) |
 | Q-2 | Q | Who in Tech can walk us through today's authorisation matrix and workflow engine? | Ask Edward | – | internal | open |
 | Q-3 | Q | Which CBB modules bind client authentication and audit trail (cyber, operational risk, outsourcing)? | Read on the page | – | regulatory | open |
 | D-1 | D | Count of clients with more than 1 user, by segment | Internal data | – | internal | needed (lifts cap on H-1) |
